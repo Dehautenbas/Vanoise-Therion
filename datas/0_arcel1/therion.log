@@ -1,0 +1,706 @@
+therion 6.2.1 (2024-03-20)
+  - using Proj 9.3.1, compiled against 9.3.1
+initialization file: C:\Program Files\Therion/therion.ini
+reading ... done
+configuration file: c:\Users\Utilisateur\Documents\GitHub\th-vanoise\datas\0_arcel1\config_PLAN.thcfg
+reading ... done
+reading source files ... done
+preprocessing database ... done
+C:\Program Files\Therion\therion.exe: warning -- year 2023 magnetic declination used for undated surveys
+undated surveys:
+Arcel1
+C:\Program Files\Therion\therion.exe: warning -- magnetic declination calculated for dates outside of optimal model range (1900 - 2024)
+output coordinate system: UTM32
+meridian convergence (deg): 1.5817
+geomag declinations (deg):
+  2022.1.1  2.6247
+  2023.1.1  2.7851
+  2024.1.1  2.9453
+  2025.1.1  3.1053
+  2026.1.1  3.2652
+  2027.1.1  3.4248
+scanning centreline tree ... done
+searching for centerline loops ... done
+calculating station coordinates ... done
+average loop error: 2.32%
+calculating basic statistics ... done
+processing extended elevation ... done
+processing references ... done
+selecting export objects ... done
+processing projection plan ... done
+average distortion: 0.83%
+
+
+############### export maps & scraps selection #################
+M  2638.49 MP_arcelin_tot@Arcel1 ()
+M  2584.65 MP_escalier@escalier_tot.Arcel1 ()
+S  2584.65 escalier_SP1@escalier_tot.Arcel1 ()
+M  2548.43 MP_pieuvre_PG-FM@pieuvre_PG-FM_tot.Arcel1 ()
+S  2553.28 pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1 ()
+S  2544.54 pieuvre_PG-FM_SP2@pieuvre_PG-FM_tot.Arcel1 ()
+S  2547.48 pieuvre_PG-FM_SP3@pieuvre_PG-FM_tot.Arcel1 ()
+M  2557.14 MP_2023@2023_tot.Arcel1 ()
+S  2596.43 arcel1_S1_P@2023_tot.Arcel1 ()
+S  2593.22 arcel1_S2_P@2023_tot.Arcel1 ()
+S  2575.94 arcel1_S3_P@2023_tot.Arcel1 ()
+S  2572.16 arcel1_S4_P@2023_tot.Arcel1 ()
+S  2551.41 arcel1_S5_P@2023_tot.Arcel1 ()
+S  2553.17 PR-amont23@2023_tot.Arcel1 ()
+S  2562.11 amont23_SP1@2023_tot.Arcel1 ()
+S  2545.45 SP1-puits_remontant@2023_tot.Arcel1 ()
+S  2541.89 SP1_Frequence51@2023_tot.Arcel1 ()
+S  2539.71 SP2_Frequence51@2023_tot.Arcel1 ()
+S  2549.41 SP-jonction-1@2023_tot.Arcel1 ()
+S  2535.11 SP-jonction-2@2023_tot.Arcel1 ()
+S  2526.79 SP-jonction-3@2023_tot.Arcel1 ()
+M  2559.86 MP_tube-de-prechauffage@tube-de-prechauffage_tot.Arcel1 ()
+S  2559.86 tube-de-prechauffage_SP1@tube-de-prechauffage_tot.Arcel1 ()
+M  2575.63 MP_pts_oublie@pts_oublie_tot.Arcel1 ()
+S  2575.63 pts_oublie_SP1@pts_oublie_tot.Arcel1 ()
+M  2616.63 MP_diaclase_MK-SP@diaclase_MK-SP_tot.Arcel1 ()
+S  2616.63 diaclase_MK-SP_SP1@diaclase_MK-SP_tot.Arcel1 ()
+M  2601.78 MP_amont24@amont24_tot.Arcel1 ()
+S  2566.19 SP_amont2024-1_1@amont24_tot.Arcel1 ()
+S  2585.12 SP_amont2024-1_2@amont24_tot.Arcel1 ()
+S  2582.40 SP_amont2024-1_3@amont24_tot.Arcel1 ()
+S  2598.76 SP_amont2024-1_4@amont24_tot.Arcel1 ()
+S  2603.41 SP_amont2024-2_1@amont24_tot.Arcel1 ()
+S  2614.25 SP_amont2024-2_2@amont24_tot.Arcel1 ()
+S  2617.04 SP_amont2024-3_1@amont24_tot.Arcel1 ()
+S  2647.07 SP_amont2024-3_2@amont24_tot.Arcel1 ()
+M  2579.54 MP_pts-actif@pts-actif_tot.Arcel1 ()
+S  2588.30 SP_pts_actif_1_1@pts-actif_tot.Arcel1 ()
+S  2570.78 SP_pts_actif_2_1@pts-actif_tot.Arcel1 ()
+M  2573.70 MP_diaclase-boucle@diaclase-boucle_tot.Arcel1 ()
+S  2573.70 diaclase-boucle_SP1@diaclase-boucle_tot.Arcel1 ()
+M  2655.24 MP_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 (faille-fossile-riviere)
+S  2656.98 SP1_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+S  2653.50 SP2_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+M  2764.28 MP_amont-2025-2@amont-2025-2_tot.Arcel1 (amont-2025-2)
+S  2741.65 SP1_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+S  2786.90 SP2_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+M  2677.63 MP_amont-2025-1@amont-2025-1_tot.Arcel1 (amont-2025-1)
+S  2685.22 SP4_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2686.37 SP3_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2661.68 SP2_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2655.19 SP1_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2699.69 SP5_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+M  2615.19 MP_aval-2025-2@aval-2025-2_tot.Arcel1 (aval-2025-2)
+S  2639.50 SP11_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2615.14 SP1_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2590.92 SP2_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+M  2640.93 MP_aval-2025-1@aval-2025-1_tot.Arcel1 (aval-2025-1)
+S  2640.93 SP1_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+S     -.-- SP2_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+M  2828.08 MP_AR14@AR14_tot.Arcel1 (AR14)
+S  2837.20 SP1_AR14@AR14_tot.Arcel1 ()
+S  2818.97 SP2_AR14@AR14_tot.Arcel1 ()
+M  2823.02 MP_amont-2026@amont-2026_tot.Arcel1 (amont-2026)
+S  2817.32 amont-2026_SP3@amont-2026_tot.Arcel1 ()
+S  2822.16 amont-2026_SP2@amont-2026_tot.Arcel1 ()
+S  2829.58 amont-2026_SP1@amont-2026_tot.Arcel1 ()
+M  2652.63 MP_desob_bruit_riviere@desob_bruit_riviere_tot.Arcel1 (desob_bruit_riviere)
+S  2656.82 desob_bruit_riviere_SP2@desob_bruit_riviere_tot.Arcel1 ()
+S  2648.43 desob_bruit_riviere_SP1@desob_bruit_riviere_tot.Arcel1 ()
+########## end of export maps & scraps selection ###############
+writing exports/arcel1_plan.pdf ...
+processing projection none ... done
+####################### metapost log file ########################
+This is MetaPost, version 2.01 (TeX Live 2021/W32TeX) (kpathsea version 6.3.3)  22 NOV 2026 23:38
+**data.mp
+(c:/Program Files/Therion/texmf/mpost/mpost.mp
+(c:/Program Files/Therion/texmf/mpost/plain.mp
+Preloading the plain mem file, version 1.005) ) (./data.mp
+{randomseed:=42}
+ [1] [2] [3] [4]
+[5] [6] [7] [8] [9] [10] [11] [12] [13] [14]
+[15] [16]
+Warning: patterncolor not supported in Therion [17] [1] [2] [3] [4] [5] [6]
+[7] [8] [9] [10] [11] [12] [13]
+[Warning: scrap outline intersects itself in scrap pieuvre_PG-FM_SP1@pieuvre_PG
+-FM_tot.Arcel1] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25]
+[26] [27] [28] [29] [30] [31] [32]
+[Warning: scrap outline intersects itself in scrap SP1_Frequence51@2023_tot.Arc
+el1] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42]
+[Warning: text scaled down to fit the path in scrap amont23_SP1@2023_tot.Arcel1
+] [43] [44] [45] [46] [47] [48] [49] [50] [51] [52]
+[Warning: scrap outline intersects itself in scrap arcel1_S4_P@2023_tot.Arcel1]
+[53] [54] [55] [56]
+[Warning: scrap outline intersects itself in scrap arcel1_S3_P@2023_tot.Arcel1]
+[57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [68] [69]
+[Warning: text scaled down to fit the path in scrap tube-de-prechauffage_SP1@tu
+be-de-prechauffage_tot.Arcel1] [70]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [71] [72]
+[Warning: scrap outline intersects itself in scrap pts_oublie_SP1@pts_oublie_to
+t.Arcel1] [73] [74] [75] [76]
+[Warning: scrap outline intersects itself in scrap diaclase_MK-SP_SP1@diaclase_
+MK-SP_tot.Arcel1] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88]
+[89] [90] [91] [92] [93] [94] [95] [96] [97] [98]
+[Warning: text scaled down to fit the path in scrap SP_amont2024-1_4@amont24_to
+t.Arcel1] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109]
+[110] [111]
+[Warning: scrap outline intersects itself in scrap SP_pts_actif_2_1@pts-actif_t
+ot.Arcel1] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]
+[123] [124] [125]
+[Warning: scrap outline intersects itself in scrap SP1_faille-fossile-riviere@f
+aille-fossile-riviere_tot.Arcel1] [126] [127] [128] [129] [130] [131] [132]
+[133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145]
+[146] [147]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]
+[158] [159] [160] [161] [162] [163] [164] [165]
+[Warning: scrap outline intersects itself in scrap SP11_aval-2025-2@aval-2025-2
+_tot.Arcel1] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176]
+[177] [178] [179] [180] [181] [182] [183]
+[Warning: text scaled down to fit the path in scrap amont-2026_SP1@amont-2026_t
+ot.Arcel1] [184] [185] [186] [187] [188] [189]
+[Warning: scrap outline intersects itself in scrap amont-2026_SP3@amont-2026_to
+t.Arcel1] [190] [191] [192] [193]
+[Warning: scrap outline intersects itself in scrap desob_bruit_riviere_SP1@deso
+b_bruit_riviere_tot.Arcel1] [194] [195] [196] [197] [198] (./mptextmp.mp) [199]
+(./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp)
+(./mptextmp.mp) (./mptextmp.mp) [200] [201] [202] [203] [204] [205] [206] [207]
+[208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220]
+[221] [222] [223] [224] [225] [226] [227] [228] [229] [230] [231] [232] [233]
+[234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246]
+[247] [248] [249] [250] [251] [252] [253] [254] [255] )
+ 
+Here is how much of MetaPost's memory you used:
+ 136647 strings using 3393691 characters
+ 14251992 bytes of node memory
+ 1779 symbolic tokens
+ 11i,82n,16p,1029b,5f stack positions out of 16i,98n,20p,1187b,6f
+272 output files written: data-patt.1 .. data.255
+
+
+#################### end of metapost log file ####################
+converting scraps ... done
+making map ... done
+######################## pdftex log file #########################
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2021/W32TeX) (preloaded format=pdfetex 2023.12.2)  22 NOV 2026 23:38
+entering extended mode
+**data.tex
+(./data.tex (./th_enc.tex) (./th_texts.tex) (./th_resources.tex
+(c:/Program Files/Therion/texmf/tex/glyphtounicode.tex)) (./th_fontdef.tex{c:/P
+rogram Files/Therion/texmf/fonts/pdftex.map})
+(./th_formdef.tex
+Normal \count register pool exhausted, switching to extended pool.)
+(./th_pagedef.tex (./th_legend.tex)) (./th_pages.tex)
+ 253 numeric registers used out of 32768
+ [1] ) 
+Here is how much of TeX's memory you used:
+ 816 strings out of 95671
+ 10174 string characters out of 1192323
+ 2984061 words of memory out of 3500000
+ 2208 multiletter control sequences out of 15000+50000
+ 21829 words of font info for 67 fonts, out of 1000000 for 2000
+ 844 hyphenation exceptions out of 5000
+ 10i,5n,9p,2409b,75s stack positions out of 5000i,500n,10000p,200000b,50000s
+<c:/Program Files/Therion/texmf/fonts/type1/cmss10.pfb><c:/Program Files/
+Therion/texmf/fonts/type1/cmssi10.pfb><c:/Program Files/Therion/texmf/fonts/typ
+e1/cmti10.pfb><c:/Program Files/Therion/texmf/fonts/type1/csss10.pfb><c:/Progra
+m Files/Therion/texmf/fonts/type1/csssi10.pfb><c:/Program Files/Therion/texmf/f
+onts/type1/csti10.pfb>
+Output written on data.pdf (1 page, 2868583 bytes).
+PDF statistics:
+ 1183 PDF objects out of 1200 (max. 8388607)
+ 594 compressed objects within 6 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 3429 words of extra memory for PDF output out of 10000 (max. 10000000)
+
+
+##################### end of pdftex log file #####################
+done
+
+
+############### export maps & scraps selection #################
+M  2638.49 MP_arcelin_tot@Arcel1 ()
+M  2584.65 MP_escalier@escalier_tot.Arcel1 ()
+S  2584.65 escalier_SP1@escalier_tot.Arcel1 ()
+M  2548.43 MP_pieuvre_PG-FM@pieuvre_PG-FM_tot.Arcel1 ()
+S  2553.28 pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1 ()
+S  2544.54 pieuvre_PG-FM_SP2@pieuvre_PG-FM_tot.Arcel1 ()
+S  2547.48 pieuvre_PG-FM_SP3@pieuvre_PG-FM_tot.Arcel1 ()
+M  2557.14 MP_2023@2023_tot.Arcel1 ()
+S  2596.43 arcel1_S1_P@2023_tot.Arcel1 ()
+S  2593.22 arcel1_S2_P@2023_tot.Arcel1 ()
+S  2575.94 arcel1_S3_P@2023_tot.Arcel1 ()
+S  2572.16 arcel1_S4_P@2023_tot.Arcel1 ()
+S  2551.41 arcel1_S5_P@2023_tot.Arcel1 ()
+S  2553.17 PR-amont23@2023_tot.Arcel1 ()
+S  2562.11 amont23_SP1@2023_tot.Arcel1 ()
+S  2545.45 SP1-puits_remontant@2023_tot.Arcel1 ()
+S  2541.89 SP1_Frequence51@2023_tot.Arcel1 ()
+S  2539.71 SP2_Frequence51@2023_tot.Arcel1 ()
+S  2549.41 SP-jonction-1@2023_tot.Arcel1 ()
+S  2535.11 SP-jonction-2@2023_tot.Arcel1 ()
+S  2526.79 SP-jonction-3@2023_tot.Arcel1 ()
+M  2559.86 MP_tube-de-prechauffage@tube-de-prechauffage_tot.Arcel1 ()
+S  2559.86 tube-de-prechauffage_SP1@tube-de-prechauffage_tot.Arcel1 ()
+M  2575.63 MP_pts_oublie@pts_oublie_tot.Arcel1 ()
+S  2575.63 pts_oublie_SP1@pts_oublie_tot.Arcel1 ()
+M  2616.63 MP_diaclase_MK-SP@diaclase_MK-SP_tot.Arcel1 ()
+S  2616.63 diaclase_MK-SP_SP1@diaclase_MK-SP_tot.Arcel1 ()
+M  2601.78 MP_amont24@amont24_tot.Arcel1 ()
+S  2566.19 SP_amont2024-1_1@amont24_tot.Arcel1 ()
+S  2585.12 SP_amont2024-1_2@amont24_tot.Arcel1 ()
+S  2582.40 SP_amont2024-1_3@amont24_tot.Arcel1 ()
+S  2598.76 SP_amont2024-1_4@amont24_tot.Arcel1 ()
+S  2603.41 SP_amont2024-2_1@amont24_tot.Arcel1 ()
+S  2614.25 SP_amont2024-2_2@amont24_tot.Arcel1 ()
+S  2617.04 SP_amont2024-3_1@amont24_tot.Arcel1 ()
+S  2647.07 SP_amont2024-3_2@amont24_tot.Arcel1 ()
+M  2579.54 MP_pts-actif@pts-actif_tot.Arcel1 ()
+S  2588.30 SP_pts_actif_1_1@pts-actif_tot.Arcel1 ()
+S  2570.78 SP_pts_actif_2_1@pts-actif_tot.Arcel1 ()
+M  2573.70 MP_diaclase-boucle@diaclase-boucle_tot.Arcel1 ()
+S  2573.70 diaclase-boucle_SP1@diaclase-boucle_tot.Arcel1 ()
+M  2655.24 MP_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 (faille-fossile-riviere)
+S  2656.98 SP1_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+S  2653.50 SP2_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+M  2764.28 MP_amont-2025-2@amont-2025-2_tot.Arcel1 (amont-2025-2)
+S  2741.65 SP1_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+S  2786.90 SP2_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+M  2677.63 MP_amont-2025-1@amont-2025-1_tot.Arcel1 (amont-2025-1)
+S  2685.22 SP4_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2686.37 SP3_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2661.68 SP2_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2655.19 SP1_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2699.69 SP5_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+M  2615.19 MP_aval-2025-2@aval-2025-2_tot.Arcel1 (aval-2025-2)
+S  2639.50 SP11_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2615.14 SP1_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2590.92 SP2_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+M  2640.93 MP_aval-2025-1@aval-2025-1_tot.Arcel1 (aval-2025-1)
+S  2640.93 SP1_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+S     -.-- SP2_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+M  2828.08 MP_AR14@AR14_tot.Arcel1 (AR14)
+S  2837.20 SP1_AR14@AR14_tot.Arcel1 ()
+S  2818.97 SP2_AR14@AR14_tot.Arcel1 ()
+M  2823.02 MP_amont-2026@amont-2026_tot.Arcel1 (amont-2026)
+S  2817.32 amont-2026_SP3@amont-2026_tot.Arcel1 ()
+S  2822.16 amont-2026_SP2@amont-2026_tot.Arcel1 ()
+S  2829.58 amont-2026_SP1@amont-2026_tot.Arcel1 ()
+M  2652.63 MP_desob_bruit_riviere@desob_bruit_riviere_tot.Arcel1 (desob_bruit_riviere)
+S  2656.82 desob_bruit_riviere_SP2@desob_bruit_riviere_tot.Arcel1 ()
+S  2648.43 desob_bruit_riviere_SP1@desob_bruit_riviere_tot.Arcel1 ()
+########## end of export maps & scraps selection ###############
+writing exports/arcel1_plan-travail.pdf ...
+####################### metapost log file ########################
+This is MetaPost, version 2.01 (TeX Live 2021/W32TeX) (kpathsea version 6.3.3)  22 NOV 2026 23:38
+**data.mp
+(c:/Program Files/Therion/texmf/mpost/mpost.mp
+(c:/Program Files/Therion/texmf/mpost/plain.mp
+Preloading the plain mem file, version 1.005) ) (./data.mp
+{randomseed:=42}
+ [1] [2] [3] [4]
+[5] [6] [7] [8] [9] [10] [11] [12] [13] [14]
+[15] [16]
+Warning: patterncolor not supported in Therion [17] [1] [2] [3] [4] [5] [6]
+[7] [8] [9] [10] [11] [12] [13]
+[Warning: scrap outline intersects itself in scrap pieuvre_PG-FM_SP1@pieuvre_PG
+-FM_tot.Arcel1] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25]
+[26] [27] [28] [29] [30] [31] [32]
+[Warning: scrap outline intersects itself in scrap SP1_Frequence51@2023_tot.Arc
+el1] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42]
+[Warning: text scaled down to fit the path in scrap amont23_SP1@2023_tot.Arcel1
+] [43] [44] [45] [46] [47] [48] [49] [50] [51] [52]
+[Warning: scrap outline intersects itself in scrap arcel1_S4_P@2023_tot.Arcel1]
+[53] [54] [55] [56]
+[Warning: scrap outline intersects itself in scrap arcel1_S3_P@2023_tot.Arcel1]
+[57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [68] [69]
+[Warning: text scaled down to fit the path in scrap tube-de-prechauffage_SP1@tu
+be-de-prechauffage_tot.Arcel1] [70]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [71] [72]
+[Warning: scrap outline intersects itself in scrap pts_oublie_SP1@pts_oublie_to
+t.Arcel1] [73] [74] [75] [76]
+[Warning: scrap outline intersects itself in scrap diaclase_MK-SP_SP1@diaclase_
+MK-SP_tot.Arcel1] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88]
+[89] [90] [91] [92] [93] [94] [95] [96] [97] [98]
+[Warning: text scaled down to fit the path in scrap SP_amont2024-1_4@amont24_to
+t.Arcel1] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109]
+[110] [111]
+[Warning: scrap outline intersects itself in scrap SP_pts_actif_2_1@pts-actif_t
+ot.Arcel1] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]
+[123] [124] [125]
+[Warning: scrap outline intersects itself in scrap SP1_faille-fossile-riviere@f
+aille-fossile-riviere_tot.Arcel1] [126] [127] [128] [129] [130] [131] [132]
+[133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145]
+[146] [147]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]
+[158] [159] [160] [161] [162] [163] [164] [165]
+[Warning: scrap outline intersects itself in scrap SP11_aval-2025-2@aval-2025-2
+_tot.Arcel1] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176]
+[177] [178] [179] [180] [181] [182] [183]
+[Warning: text scaled down to fit the path in scrap amont-2026_SP1@amont-2026_t
+ot.Arcel1] [184] [185] [186] [187] [188] [189]
+[Warning: scrap outline intersects itself in scrap amont-2026_SP3@amont-2026_to
+t.Arcel1] [190] [191] [192] [193]
+[Warning: scrap outline intersects itself in scrap desob_bruit_riviere_SP1@deso
+b_bruit_riviere_tot.Arcel1] [194] [195] [196] [197] [198] (./mptextmp.mp) [199]
+(./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp)
+(./mptextmp.mp) (./mptextmp.mp) [200] [201] [202] [203] [204] [205] [206] [207]
+[208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220]
+[221] [222] [223] [224] [225] [226] [227] [228] [229] [230] [231] [232] [233]
+[234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246]
+[247] [248] [249] [250] [251] [252] [253] [254] [255] )
+ 
+Here is how much of MetaPost's memory you used:
+ 136647 strings using 3393691 characters
+ 14251992 bytes of node memory
+ 1779 symbolic tokens
+ 11i,82n,16p,1029b,5f stack positions out of 16i,98n,20p,1187b,6f
+272 output files written: data-patt.1 .. data.255
+
+
+#################### end of metapost log file ####################
+converting scraps ... done
+making map ... done
+######################## pdftex log file #########################
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2021/W32TeX) (preloaded format=pdfetex 2023.12.2)  22 NOV 2026 23:38
+entering extended mode
+**data.tex
+(./data.tex (./th_enc.tex) (./th_texts.tex) (./th_resources.tex
+(c:/Program Files/Therion/texmf/tex/glyphtounicode.tex)) (./th_fontdef.tex{c:/P
+rogram Files/Therion/texmf/fonts/pdftex.map})
+(./th_formdef.tex
+Normal \count register pool exhausted, switching to extended pool.)
+(./th_pagedef.tex (./th_legend.tex)) (./th_pages.tex)
+ 253 numeric registers used out of 32768
+ [1] ) 
+Here is how much of TeX's memory you used:
+ 816 strings out of 95671
+ 10174 string characters out of 1192323
+ 2984061 words of memory out of 3500000
+ 2208 multiletter control sequences out of 15000+50000
+ 21829 words of font info for 67 fonts, out of 1000000 for 2000
+ 844 hyphenation exceptions out of 5000
+ 10i,5n,9p,2409b,75s stack positions out of 5000i,500n,10000p,200000b,50000s
+<c:/Program Files/Therion/texmf/fonts/type1/cmss10.pfb><c:/Program Files/
+Therion/texmf/fonts/type1/cmssi10.pfb><c:/Program Files/Therion/texmf/fonts/typ
+e1/cmti10.pfb><c:/Program Files/Therion/texmf/fonts/type1/csss10.pfb><c:/Progra
+m Files/Therion/texmf/fonts/type1/csssi10.pfb><c:/Program Files/Therion/texmf/f
+onts/type1/csti10.pfb>
+Output written on data.pdf (1 page, 2868583 bytes).
+PDF statistics:
+ 1183 PDF objects out of 1200 (max. 8388607)
+ 594 compressed objects within 6 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 3429 words of extra memory for PDF output out of 10000 (max. 10000000)
+
+
+##################### end of pdftex log file #####################
+done
+writing exports/arcelin.lox ............
+C:\Program Files\Therion\therion.exe: warning -- amont23_SP1@2023_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+..
+C:\Program Files\Therion\therion.exe: warning -- SP1_Frequence51@2023_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.....
+C:\Program Files\Therion\therion.exe: warning -- SP_amont2024-1_2@amont24_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+....
+C:\Program Files\Therion\therion.exe: warning -- SP_amont2024-2_1@amont24_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+...
+C:\Program Files\Therion\therion.exe: warning -- SP_amont2024-3_2@amont24_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.
+C:\Program Files\Therion\therion.exe: warning -- diaclase_MK-SP_SP1@diaclase_MK-SP_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.
+C:\Program Files\Therion\therion.exe: warning -- escalier_SP1@escalier_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.
+C:\Program Files\Therion\therion.exe: warning -- pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+C:\Program Files\Therion\therion.exe: warning -- pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1 -- invalid scrap outline
+.
+C:\Program Files\Therion\therion.exe: warning -- pieuvre_PG-FM_SP2@pieuvre_PG-FM_tot.Arcel1 -- invalid scrap outline
+........
+C:\Program Files\Therion\therion.exe: warning -- SP3_amont-2025-1@amont-2025-1_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+...........
+C:\Program Files\Therion\therion.exe: warning -- SP1_amont-2025-2@amont-2025-2_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.
+C:\Program Files\Therion\therion.exe: warning -- SP2_amont-2025-2@amont-2025-2_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.....
+C:\Program Files\Therion\therion.exe: warning -- amont-2026_SP1@amont-2026_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+.
+C:\Program Files\Therion\therion.exe: warning -- desob_bruit_riviere_SP1@desob_bruit_riviere_tot.Arcel1 -- multiple scrap outer outlines not supported yet
+. done
+
+
+############### export maps & scraps selection #################
+M  2638.49 MP_arcelin_tot@Arcel1 ()
+M  2584.65 MP_escalier@escalier_tot.Arcel1 ()
+S  2584.65 escalier_SP1@escalier_tot.Arcel1 ()
+M  2548.43 MP_pieuvre_PG-FM@pieuvre_PG-FM_tot.Arcel1 ()
+S  2553.28 pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1 ()
+S  2544.54 pieuvre_PG-FM_SP2@pieuvre_PG-FM_tot.Arcel1 ()
+S  2547.48 pieuvre_PG-FM_SP3@pieuvre_PG-FM_tot.Arcel1 ()
+M  2557.14 MP_2023@2023_tot.Arcel1 ()
+S  2596.43 arcel1_S1_P@2023_tot.Arcel1 ()
+S  2593.22 arcel1_S2_P@2023_tot.Arcel1 ()
+S  2575.94 arcel1_S3_P@2023_tot.Arcel1 ()
+S  2572.16 arcel1_S4_P@2023_tot.Arcel1 ()
+S  2551.41 arcel1_S5_P@2023_tot.Arcel1 ()
+S  2553.17 PR-amont23@2023_tot.Arcel1 ()
+S  2562.11 amont23_SP1@2023_tot.Arcel1 ()
+S  2545.45 SP1-puits_remontant@2023_tot.Arcel1 ()
+S  2541.89 SP1_Frequence51@2023_tot.Arcel1 ()
+S  2539.71 SP2_Frequence51@2023_tot.Arcel1 ()
+S  2549.41 SP-jonction-1@2023_tot.Arcel1 ()
+S  2535.11 SP-jonction-2@2023_tot.Arcel1 ()
+S  2526.79 SP-jonction-3@2023_tot.Arcel1 ()
+M  2559.86 MP_tube-de-prechauffage@tube-de-prechauffage_tot.Arcel1 ()
+S  2559.86 tube-de-prechauffage_SP1@tube-de-prechauffage_tot.Arcel1 ()
+M  2575.63 MP_pts_oublie@pts_oublie_tot.Arcel1 ()
+S  2575.63 pts_oublie_SP1@pts_oublie_tot.Arcel1 ()
+M  2616.63 MP_diaclase_MK-SP@diaclase_MK-SP_tot.Arcel1 ()
+S  2616.63 diaclase_MK-SP_SP1@diaclase_MK-SP_tot.Arcel1 ()
+M  2601.78 MP_amont24@amont24_tot.Arcel1 ()
+S  2566.19 SP_amont2024-1_1@amont24_tot.Arcel1 ()
+S  2585.12 SP_amont2024-1_2@amont24_tot.Arcel1 ()
+S  2582.40 SP_amont2024-1_3@amont24_tot.Arcel1 ()
+S  2598.76 SP_amont2024-1_4@amont24_tot.Arcel1 ()
+S  2603.41 SP_amont2024-2_1@amont24_tot.Arcel1 ()
+S  2614.25 SP_amont2024-2_2@amont24_tot.Arcel1 ()
+S  2617.04 SP_amont2024-3_1@amont24_tot.Arcel1 ()
+S  2647.07 SP_amont2024-3_2@amont24_tot.Arcel1 ()
+M  2579.54 MP_pts-actif@pts-actif_tot.Arcel1 ()
+S  2588.30 SP_pts_actif_1_1@pts-actif_tot.Arcel1 ()
+S  2570.78 SP_pts_actif_2_1@pts-actif_tot.Arcel1 ()
+M  2573.70 MP_diaclase-boucle@diaclase-boucle_tot.Arcel1 ()
+S  2573.70 diaclase-boucle_SP1@diaclase-boucle_tot.Arcel1 ()
+M  2655.24 MP_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 (faille-fossile-riviere)
+S  2656.98 SP1_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+S  2653.50 SP2_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1 ()
+M  2764.28 MP_amont-2025-2@amont-2025-2_tot.Arcel1 (amont-2025-2)
+S  2741.65 SP1_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+S  2786.90 SP2_amont-2025-2@amont-2025-2_tot.Arcel1 ()
+M  2677.63 MP_amont-2025-1@amont-2025-1_tot.Arcel1 (amont-2025-1)
+S  2685.22 SP4_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2686.37 SP3_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2661.68 SP2_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2655.19 SP1_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+S  2699.69 SP5_amont-2025-1@amont-2025-1_tot.Arcel1 ()
+M  2615.19 MP_aval-2025-2@aval-2025-2_tot.Arcel1 (aval-2025-2)
+S  2639.50 SP11_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2615.14 SP1_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+S  2590.92 SP2_aval-2025-2@aval-2025-2_tot.Arcel1 ()
+M  2640.93 MP_aval-2025-1@aval-2025-1_tot.Arcel1 (aval-2025-1)
+S  2640.93 SP1_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+S     -.-- SP2_aval-2025-1@aval-2025-1_tot.Arcel1 ()
+M  2828.08 MP_AR14@AR14_tot.Arcel1 (AR14)
+S  2837.20 SP1_AR14@AR14_tot.Arcel1 ()
+S  2818.97 SP2_AR14@AR14_tot.Arcel1 ()
+M  2823.02 MP_amont-2026@amont-2026_tot.Arcel1 (amont-2026)
+S  2817.32 amont-2026_SP3@amont-2026_tot.Arcel1 ()
+S  2822.16 amont-2026_SP2@amont-2026_tot.Arcel1 ()
+S  2829.58 amont-2026_SP1@amont-2026_tot.Arcel1 ()
+M  2652.63 MP_desob_bruit_riviere@desob_bruit_riviere_tot.Arcel1 (desob_bruit_riviere)
+S  2656.82 desob_bruit_riviere_SP2@desob_bruit_riviere_tot.Arcel1 ()
+S  2648.43 desob_bruit_riviere_SP1@desob_bruit_riviere_tot.Arcel1 ()
+########## end of export maps & scraps selection ###############
+writing exports/arcel1_plan-surface.pdf ...
+####################### metapost log file ########################
+This is MetaPost, version 2.01 (TeX Live 2021/W32TeX) (kpathsea version 6.3.3)  22 NOV 2026 23:38
+**data.mp
+(c:/Program Files/Therion/texmf/mpost/mpost.mp
+(c:/Program Files/Therion/texmf/mpost/plain.mp
+Preloading the plain mem file, version 1.005) ) (./data.mp
+{randomseed:=42}
+ [1] [2] [3] [4]
+[5] [6] [7] [8] [9] [10] [11] [12] [13] [14]
+[15] [16]
+Warning: patterncolor not supported in Therion [17] [1] [2] [3] [4] [5] [6]
+[7] [8] [9] [10] [11] [12] [13]
+[Warning: scrap outline intersects itself in scrap pieuvre_PG-FM_SP1@pieuvre_PG
+-FM_tot.Arcel1] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25]
+[26] [27] [28] [29] [30] [31] [32]
+[Warning: scrap outline intersects itself in scrap SP1_Frequence51@2023_tot.Arc
+el1] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42]
+[Warning: text scaled down to fit the path in scrap amont23_SP1@2023_tot.Arcel1
+] [43] [44] [45] [46] [47] [48] [49] [50] [51] [52]
+[Warning: scrap outline intersects itself in scrap arcel1_S4_P@2023_tot.Arcel1]
+[53] [54] [55] [56]
+[Warning: scrap outline intersects itself in scrap arcel1_S3_P@2023_tot.Arcel1]
+[57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [68] [69]
+[Warning: text scaled down to fit the path in scrap tube-de-prechauffage_SP1@tu
+be-de-prechauffage_tot.Arcel1] [70]
+[Warning: scrap outline intersects itself in scrap tube-de-prechauffage_SP1@tub
+e-de-prechauffage_tot.Arcel1] [71] [72]
+[Warning: scrap outline intersects itself in scrap pts_oublie_SP1@pts_oublie_to
+t.Arcel1] [73] [74] [75] [76]
+[Warning: scrap outline intersects itself in scrap diaclase_MK-SP_SP1@diaclase_
+MK-SP_tot.Arcel1] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88]
+[89] [90] [91] [92] [93] [94] [95] [96] [97] [98]
+[Warning: text scaled down to fit the path in scrap SP_amont2024-1_4@amont24_to
+t.Arcel1] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109]
+[110] [111]
+[Warning: scrap outline intersects itself in scrap SP_pts_actif_2_1@pts-actif_t
+ot.Arcel1] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122]
+[123] [124] [125]
+[Warning: scrap outline intersects itself in scrap SP1_faille-fossile-riviere@f
+aille-fossile-riviere_tot.Arcel1] [126] [127] [128] [129] [130] [131] [132]
+[133] [134] [135] [136] [137] [138] [139] [140] [141] [142] [143] [144] [145]
+[146] [147]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1]
+[Warning: text scaled down to fit the path in scrap SP2_amont-2025-1@amont-2025
+-1_tot.Arcel1] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]
+[158] [159] [160] [161] [162] [163] [164] [165]
+[Warning: scrap outline intersects itself in scrap SP11_aval-2025-2@aval-2025-2
+_tot.Arcel1] [166] [167] [168] [169] [170] [171] [172] [173] [174] [175] [176]
+[177] [178] [179] [180] [181] [182] [183]
+[Warning: text scaled down to fit the path in scrap amont-2026_SP1@amont-2026_t
+ot.Arcel1] [184] [185] [186] [187] [188] [189]
+[Warning: scrap outline intersects itself in scrap amont-2026_SP3@amont-2026_to
+t.Arcel1] [190] [191] [192] [193]
+[Warning: scrap outline intersects itself in scrap desob_bruit_riviere_SP1@deso
+b_bruit_riviere_tot.Arcel1] [194] [195] [196] [197] [198] (./mptextmp.mp) [199]
+(./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp) (./mptextmp.mp)
+(./mptextmp.mp) (./mptextmp.mp) [200] [201] [202] [203] [204] [205] [206] [207]
+[208] [209] [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220]
+[221] [222] [223] [224] [225] [226] [227] [228] [229] [230] [231] [232] [233]
+[234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] )
+
+ 
+Here is how much of MetaPost's memory you used:
+ 136655 strings using 3389297 characters
+ 14270040 bytes of node memory
+ 1779 symbolic tokens
+ 11i,82n,16p,1029b,5f stack positions out of 16i,98n,20p,1187b,6f263 output files written: data-patt.1 .. data.246
+
+
+#################### end of metapost log file ####################
+converting scraps ... done
+making map ... done
+######################## pdftex log file #########################
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2021/W32TeX) (preloaded format=pdfetex 2023.12.2)  22 NOV 2026 23:39
+entering extended mode
+**data.tex
+(./data.tex (./th_enc.tex) (./th_texts.tex) (./th_resources.tex
+(c:/Program Files/Therion/texmf/tex/glyphtounicode.tex)) (./th_fontdef.tex{c:/P
+rogram Files/Therion/texmf/fonts/pdftex.map})
+(./th_formdef.tex
+Normal \count register pool exhausted, switching to extended pool.)
+(./th_pagedef.tex (./th_legend.tex) <c:/Users/Utilisateur/Documents/GitHub/th-v
+anoise/datas/0_arcel1/../surface/Ortho.png>) (./th_pages.tex)
+ 253 numeric registers used out of 32768
+ [1] ) 
+Here is how much of TeX's memory you used:
+ 808 strings out of 95671
+ 10105 string characters out of 1192323
+ 2986854 words of memory out of 3500000
+ 2200 multiletter control sequences out of 15000+50000
+ 21829 words of font info for 67 fonts, out of 1000000 for 2000
+ 844 hyphenation exceptions out of 5000
+ 10i,5n,9p,2409b,75s stack positions out of 5000i,500n,10000p,200000b,50000s
+<c:/Program Files/Therion/texmf/fonts/type1/cmss10.pfb><c:/Program Files/
+Therion/texmf/fonts/type1/cmssi10.pfb><c:/Program Files/Therion/texmf/fonts/typ
+e1/cmti10.pfb><c:/Program Files/Therion/texmf/fonts/type1/csss10.pfb><c:/Progra
+m Files/Therion/texmf/fonts/type1/csssi10.pfb><c:/Program Files/Therion/texmf/f
+onts/type1/csti10.pfb>
+Output written on data.pdf (1 page, 46340047 bytes).
+PDF statistics:
+ 1170 PDF objects out of 1200 (max. 8388607)
+ 587 compressed objects within 6 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 3386 words of extra memory for PDF output out of 10000 (max. 10000000)
+
+
+##################### end of pdftex log file #####################
+done
+compilation time: 63 sec
+
+
+######################### loop errors ##########################
+REL-ERR ABS-ERR TOTAL-L STS X-ERROR Y-ERROR Z-ERROR STATIONS
+  7.66%    3.4m   45.0m  15    3.4m    0.1m    0.5m [27@frequence51.2023_tot.Arcel1 - 28 - PTR_2 - 2 - 4 - 5 - 6 - 16b - 17 - 18 - 19 - 20 - 21 - P - 26 - 27]
+  6.88%    2.9m   42.4m   7    2.6m    0.7m   -1.2m [16@escalier.escalier_tot.Arcel1 - 16a - 16b - 16c - 13 - 14 - 15 - 16]
+  5.74%    1.0m   17.7m   8   -0.7m   -0.7m    0.3m [26@pieuvre_PG-FM.pieuvre_PG-FM_tot.Arcel1 - 25 - 24 - 23 - 22 - 21 - 20 - 19 - 18 = 26]
+  4.34%    0.9m   20.5m   7    0.4m   -0.7m   -0.4m [51-ptr-29@amont-2025-1.amont-2025-1_tot.Arcel1 - 54 - 55 - 56 - 57 - 53 - 52 - 51-ptr-29]
+  2.89%    1.6m   54.7m  14    1.5m    0.3m   -0.3m [18@amont-2026.amont-2026_tot.Arcel1 - 58 - 59 - 60 - 61 - 3 - 4 - 11 - 12 - 13 - 14 - 15 - 16 - 17 - 18]
+  1.44%    0.6m   41.1m  14    0.2m    0.3m    0.4m [47-ptr13@amont-2025-1.amont-2025-1_tot.Arcel1 - 97 - 96 - 95 - 94 - 93 - 92 - 91 - 90 - 89 - 88 - 87 - 49 - 48 - 47-ptr13]
+  1.19%    1.2m  101.0m  24    0.2m   -0.6m   -1.0m [135@faille-fossile-riviere.faille-fossile-riviere_tot.Arcel1 - 136 - 137 - 138 - 139 - 140 - 107 - 108 - 109 - 110 - 111 - 112 - 113 - 114 - 115 - 116 - 117 - 118 - 119 - 130 - 131 - 132 - 133 - 134 - 135]
+  0.79%    2.5m  321.8m  64    1.9m   -0.2m    1.6m [236@escalier.escalier_tot.Arcel1 - 235 - 234 - 233 - 23 - 22 - 21 - 20 - 199 - 19 - 18 - 17 - 16 - 15 - 14 - 13 - 12 - 11 - 10 - 9 - 8 - 7 - 6 - 5 - 4 - 3 - 3a - 3b - 3c = 15@amont2024-1.amont24_tot.Arcel1 - 14 - 13 - 12 - 11 - 10 - 9 - 8 - 7 - 6 - 5 - 4 - 3 - 2 - 1 - 0 = 40@amont.2023_tot.Arcel1 - 39 - 38 - 37 - 36 - 35 - 34 - 33 - 32 - 31 - 30 - 29 - 28 - 27 - 26 - 25 - 24 - 23 - 22 - 21 - 20 - 19 = 236@escalier.escalier_tot.Arcel1]
+  0.62%    0.3m   47.6m  14    0.1m    0.1m    0.2m [39@amont2024-1.amont24_tot.Arcel1 - 38 - 37 - 36 - 35 - 34 - 33 - 32 - 31 - 30 - 29 - 28 - 27 - 26 - 25 = 39]
+##################### end of loop errors #######################
+
+
+###################### scrap distortions #######################
+ PROJECTION: plan
+ AVERAGE  MAXIMAL  SCRAP
+   0.98%   89.16%  SP1_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1
+  12.99%   83.78%  desob_bruit_riviere_SP2@desob_bruit_riviere_tot.Arcel1
+   3.82%   83.13%  pts_oublie_SP1@pts_oublie_tot.Arcel1
+   2.68%   81.88%  SP1_Frequence51@2023_tot.Arcel1
+   0.61%   77.14%  SP-jonction-2@2023_tot.Arcel1
+   2.59%   76.52%  pieuvre_PG-FM_SP2@pieuvre_PG-FM_tot.Arcel1
+   1.38%   75.59%  SP2_Frequence51@2023_tot.Arcel1
+   0.07%   72.82%  SP_amont2024-3_1@amont24_tot.Arcel1
+   0.75%   72.78%  amont23_SP1@2023_tot.Arcel1
+  42.09%   71.87%  pieuvre_PG-FM_SP3@pieuvre_PG-FM_tot.Arcel1
+   8.26%   65.22%  SP1-puits_remontant@2023_tot.Arcel1
+   0.80%   64.77%  diaclase-boucle_SP1@diaclase-boucle_tot.Arcel1
+   0.12%   64.46%  SP_amont2024-2_2@amont24_tot.Arcel1
+   0.86%   64.34%  SP_amont2024-1_1@amont24_tot.Arcel1
+   0.90%   64.01%  pieuvre_PG-FM_SP1@pieuvre_PG-FM_tot.Arcel1
+   0.67%   63.41%  SP_amont2024-1_2@amont24_tot.Arcel1
+   0.86%   63.36%  SP_amont2024-3_2@amont24_tot.Arcel1
+   4.60%   60.97%  SP1_amont-2025-1@amont-2025-1_tot.Arcel1
+   0.21%   60.64%  SP_amont2024-2_1@amont24_tot.Arcel1
+   4.05%   56.21%  SP-jonction-1@2023_tot.Arcel1
+   0.18%   55.51%  SP_pts_actif_1_1@pts-actif_tot.Arcel1
+   0.28%   50.26%  SP_amont2024-1_4@amont24_tot.Arcel1
+   0.40%   50.18%  diaclase_MK-SP_SP1@diaclase_MK-SP_tot.Arcel1
+   0.21%   50.07%  SP1_aval-2025-1@aval-2025-1_tot.Arcel1
+   0.14%   49.49%  SP1_amont-2025-2@amont-2025-2_tot.Arcel1
+   0.16%   45.59%  SP3_amont-2025-1@amont-2025-1_tot.Arcel1
+   1.60%   42.61%  arcel1_S5_P@2023_tot.Arcel1
+   0.78%   39.03%  SP2_faille-fossile-riviere@faille-fossile-riviere_tot.Arcel1
+   0.13%   36.27%  SP_pts_actif_2_1@pts-actif_tot.Arcel1
+   0.08%   22.97%  amont-2026_SP1@amont-2026_tot.Arcel1
+   0.35%   17.82%  escalier_SP1@escalier_tot.Arcel1
+   0.11%   15.05%  SP2_amont-2025-2@amont-2025-2_tot.Arcel1
+   0.18%    4.76%  SP1_aval-2025-2@aval-2025-2_tot.Arcel1
+   0.04%    4.14%  SP11_aval-2025-2@aval-2025-2_tot.Arcel1
+   0.13%    2.29%  SP-jonction-3@2023_tot.Arcel1
+   0.17%    2.18%  arcel1_S1_P@2023_tot.Arcel1
+   0.10%    1.79%  arcel1_S3_P@2023_tot.Arcel1
+   0.07%    1.15%  SP_amont2024-1_3@amont24_tot.Arcel1
+   0.09%    0.99%  arcel1_S2_P@2023_tot.Arcel1
+   0.29%    0.89%  SP4_amont-2025-1@amont-2025-1_tot.Arcel1
+   0.10%    0.78%  amont-2026_SP3@amont-2026_tot.Arcel1
+   0.06%    0.44%  arcel1_S4_P@2023_tot.Arcel1
+   0.00%    0.06%  SP2_aval-2025-2@aval-2025-2_tot.Arcel1
+   0.01%    0.05%  tube-de-prechauffage_SP1@tube-de-prechauffage_tot.Arcel1
+   0.00%    0.04%  SP1_AR14@AR14_tot.Arcel1
+   0.00%    0.04%  SP2_amont-2025-1@amont-2025-1_tot.Arcel1
+   0.01%    0.04%  amont-2026_SP2@amont-2026_tot.Arcel1
+   0.00%    0.03%  PR-amont23@2023_tot.Arcel1
+   0.00%    0.03%  SP5_amont-2025-1@amont-2025-1_tot.Arcel1
+   0.01%    0.02%  SP2_AR14@AR14_tot.Arcel1
+   0.00%    0.01%  desob_bruit_riviere_SP1@desob_bruit_riviere_tot.Arcel1
+   0.00%    0.00%  SP2_aval-2025-1@aval-2025-1_tot.Arcel1
+   0.00%    0.00%  scrap167@amont24_tot.Arcel1
+   0.00%    0.00%  SP6_amont-2025-1@amont-2025-1_tot.Arcel1
+################### end of scrap distortions ###################
+
+############# CRS transformations chosen by PROJ ###############
+  Area of Use (AoU): (6.770, 45.365) (6.809, 45.382)
+  [UTM32 → LONG-LAT] AoU: [yes] transformation: [Inverse of UTM zone 32N + axis order change (2D)] definition: [proj=pipeline step inv proj=utm zone=32 ellps=WGS84 step proj=unitconvert xy_in=rad xy_out=deg] accuracy: [0.000 m]
+  [UTM32 → LAT-LONG] AoU: [no] transformation: [Inverse of UTM zone 32N + axis order change (2D)] definition: [proj=pipeline step inv proj=utm zone=32 ellps=WGS84 step proj=unitconvert xy_in=rad xy_out=deg] accuracy: [0.000 m]
+  [UTM32 → UTM32] AoU: [yes] transformation: [Inverse of UTM zone 32N + UTM zone 32N] definition: [proj=noop ellps=GRS80] accuracy: [0.000 m]
+  [UTM32 → EPSG:4326] AoU: [yes] transformation: [Inverse of UTM zone 32N + axis order change (2D)] definition: [proj=pipeline step inv proj=utm zone=32 ellps=WGS84 step proj=unitconvert xy_in=rad xy_out=deg] accuracy: [0.000 m]
+  [EPSG:2154 → LAT-LONG] AoU: [no] transformation: [Inverse of Lambert-93 + RGF93 v1 to WGS 84 (1) + axis order change (2D)] definition: [proj=pipeline step inv proj=lcc lat_0=46.5 lon_0=3 lat_1=49 lat_2=44 x_0=700000 y_0=6600000 ellps=GRS80 step proj=unitconvert xy_in=rad xy_out=deg] accuracy: [1.000 m]
+  [EPSG:2154 → UTM32] AoU: [yes] transformation: [Inverse of Lambert-93 + RGF93 v1 to WGS 84 (1) + UTM zone 32N] definition: [proj=pipeline step inv proj=lcc lat_0=46.5 lon_0=3 lat_1=49 lat_2=44 x_0=700000 y_0=6600000 ellps=GRS80 step proj=utm zone=32 ellps=WGS84] accuracy: [1.000 m]
+  [EPSG:4326 → UTM32] AoU: [yes] transformation: [axis order change (2D) + UTM zone 32N] definition: [proj=pipeline step proj=unitconvert xy_in=deg xy_out=rad step proj=utm zone=32 ellps=WGS84] accuracy: [0.000 m]
+########## end of CRS transformations chosen by PROJ ###########

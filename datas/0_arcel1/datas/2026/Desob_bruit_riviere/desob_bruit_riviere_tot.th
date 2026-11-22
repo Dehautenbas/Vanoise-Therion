@@ -1,0 +1,21 @@
+encoding  utf-8
+survey desob_bruit_riviere_tot -title "desob_bruit_riviere"
+
+input desob_bruit_riviere_M.th
+
+
+    input datas/desob_bruit_riviere.th    
+
+    
+
+
+#####   PLAN    #####
+    input datas/desob_bruit_riviere.th2
+
+
+##### COUPE EXTENTED #####   
+ #   input datas/desob_bruit_riviere_C.th2
+
+
+
+endsurvey

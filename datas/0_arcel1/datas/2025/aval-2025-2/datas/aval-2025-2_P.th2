@@ -1,6 +1,6 @@
 encoding  utf-8
 ##XTHERION## xth_me_area_adjust 194.0 -30 1716.06 4675.33
-##XTHERION## xth_me_area_zoom_to 400
+##XTHERION## xth_me_area_zoom_to 200
 ##XTHERION## xth_me_image_insert {255.65499999999997 1 1.0} {1988.56 0} aval-2025-2_P.xvi 0 {}
 
 
@@ -139,13 +139,7 @@ line wall -reverse on
   smooth off
 endline
 
-line water-flow
-  1697.5 -13.5
-  1697.5 -13.5 1458.5 128.0 1453.0 130.5
-  smooth off
-endline
-
-point 1418.0 146.5 label -text ?
+point 1450.0 132.5 label -text ?
 
 line water-flow
 endline

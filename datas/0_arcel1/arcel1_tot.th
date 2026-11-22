@@ -81,6 +81,9 @@ input arcel1_map.th
   input datas/2026/amont-2026/amont-2026_tot.th #Martin
     equate 100@amont-2026.amont-2026_tot 0@amont-2025-2.amont-2025-2_tot
       join amont-2026_SP1@amont-2026_tot SP2_amont-2025-2@amont-2025-2_tot
+  input datas/2026/Desob_bruit_riviere/desob_bruit_riviere_tot.th
+    equate 127@faille-fossile-riviere.faille-fossile-riviere_tot 8@desob_bruit_riviere.desob_bruit_riviere_tot
+      join SP1_faille-fossile-riviere@faille-fossile-riviere_tot desob_bruit_riviere_SP2@desob_bruit_riviere_tot
 
 centerline
 data normal from to length compass clino ignoreall

@@ -68,7 +68,7 @@ line floor-step
   smooth off
 endline
 
-point -16.5 316.75 label -text "<it>AR51" -scale xl
+point -16.5 316.75 label -text "<it>AR14" -scale xl
 
 line floor-step
   89.25 257.0
@@ -291,11 +291,13 @@ endline
 line floor-step
   288.0 89.0
   288.0 89.0 279.25 78.0 286.5 72.5
+  smooth off
 endline
 
 line floor-step -reverse on
   260.0 80.0
   260.0 80.0 248.75 86.5 255.25 94.25
+  smooth off
 endline
 
 line floor-step -reverse on
@@ -336,6 +338,7 @@ line wall -reverse on
   308.0 91.25 312.25 90.25 312.5 86.75
   312.75 83.25 315.25 70.25 309.75 68.75
   304.25 67.25 301.25 70.75 299.0 70.75
+  smooth off
 endline
 
 line wall -reverse on
