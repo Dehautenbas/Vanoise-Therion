@@ -1,6 +1,6 @@
 encoding  utf-8
-input ../../config2.thcfg
-input ../../../layouts/config3.thcfg
+input ../../../config2.thcfg
+input ../../../../../layouts/config3.thcfg
 source amont-2026_tot.th
 
 
@@ -14,7 +14,7 @@ select MC_amont-2026@amont-2026-tot      #uncomment ONLY one
      -output exports/amont-2026_coupe.pdf \
 
 ### Stations             # l'ordre des layouts est importants !
-#export map \
+export map \
      -projection extended \
      -layout coupe \
      -layout centerline \

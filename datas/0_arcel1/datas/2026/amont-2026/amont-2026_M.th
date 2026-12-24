@@ -11,5 +11,12 @@ endmap
 
 map MC_amont-2026 -proj extended -title "amont-2026"
   amont-2026_SC1
+  break
+  amont-2026_SC2
+  break
+  amont-2026_SC3
+endmap
 
+map MC-2_amont-2026 -proj extended -title "amont-2026"
+  amont-2026_SC4 
 endmap

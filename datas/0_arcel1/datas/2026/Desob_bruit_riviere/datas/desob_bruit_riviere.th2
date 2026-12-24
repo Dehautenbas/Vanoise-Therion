@@ -63,7 +63,7 @@ point 270.75 136.75 blocks -orientation 250.0 -scale xs
 
 point 238.75 132.5 blocks -orientation 120.0 -scale s
 
-line pit
+line contour
   248.5 218.5
   247.5 219.0 243.25 227.5 241.75 229.0
   240.25 230.5 237.5 233.0 237.5 235.5
@@ -197,6 +197,7 @@ line water-flow
   179.25 265.0 160.25 261.5 148.75 261.0
   137.25 260.5 145.75 256.5 105.0 259.25
   64.25 262.0 40.25 267.75 37.5 271.25
+  smooth off
 endline
 
 line wall -reverse on
@@ -316,6 +317,7 @@ line contour -reverse on
   250.5 187.75 244.0 192.75 249.75 192.5
   255.5 192.25 258.75 194.75 262.25 192.25
   265.75 189.75 268.25 189.0 268.25 187.75
+  smooth off
 endline
 
 line contour -reverse on
@@ -324,14 +326,16 @@ line contour -reverse on
   236.5 203.75 241.5 203.75 245.5 203.75
   249.5 203.75 253.75 203.5 256.75 203.5
   259.75 203.5 265.0 203.75 266.75 203.75
+  smooth off
 endline
 
-line contour -reverse on
+line gradient -reverse on
   217.75 203.5
   217.75 203.5 200.0 211.0 213.25 212.0
   226.5 213.0 231.75 211.5 234.25 212.25
   236.75 213.0 247.0 211.75 248.75 211.5
   250.5 211.25 260.25 210.75 262.0 210.75
+  smooth off
 endline
 
 line contour -reverse on
@@ -351,6 +355,7 @@ line pit -reverse on
   222.0 242.5 229.0 241.75 234.0 242.0
   239.0 242.25 243.0 240.25 246.75 239.75
   250.5 239.25 252.0 230.5 254.5 229.25
+  smooth off
 endline
 
 line wall

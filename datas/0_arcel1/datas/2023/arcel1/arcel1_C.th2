@@ -1503,9 +1503,9 @@ line border
   smooth off
 endline
 
-point 931.0 5442.0 label -text "Entrée Arcel1" -scale xl
+point 931.0 5900.0 label -text "<it>Arcel1" -scale xl
 
-point 923.0 5364.0 entrance -orientation 178.0
+point 923.0 5364.0 entrance -orientation 178.0 -scale xl
 
 line border
   867.0 5104.0
@@ -2231,17 +2231,17 @@ endscrap
 
 scrap arcel1_S4_C -projection extended -station-names "" "@frequence51" -scale [-128.0 -128.0 7293.358200000001 -128.0 0.0 0.0 188.50249828 0.0 m]
 
-point 1989.0 621.0 entrance -orientation 91.7
+point 1989.0 621.0 entrance -orientation 91.7 -scale xl
 
-point 1472.0 940.0 label -text "Entrée sup" -scale xl
+point 100.0 500.0 label -text "<it> Fréquence 51 sup." -scale xl
 
-point 1860.0 515.0 entrance -orientation 103.0
+point 1860.0 515.0 entrance -orientation 103.0 -scale xl
 
-point 3831.0 121.0 entrance -orientation 58.8
+point 3831.0 121.0 entrance -orientation 58.8 -scale xl
 
-point 4019.0 -116.0 entrance -orientation 71.5
+point 4019.0 -116.0 entrance -orientation 71.5 -scale xl
 
-point 2724.0 -400.0 label -text "Entrée Fréquence 51" -scale xl
+point 2724.0 -400.0 label -text "<it> Fréquence 51" -scale xl
 
 point 4173.04 -44.12540000000001 station -name F51
 

@@ -1,8 +1,7 @@
 encoding  utf-8
 ##XTHERION## xth_me_area_adjust -1776.42 -1944.88 1790.65 1948.33
-##XTHERION## xth_me_area_zoom_to 200
-##XTHERION## xth_me_image_insert {725.1500000000001 1 1.0} {392.8575000000001 0} amont-2026_P.xvi 0 {}
-
+##XTHERION## xth_me_area_zoom_to 50
+##XTHERION## xth_me_image_insert {721.65 1 1.0} {383.8575 0} amont-2026_P.xvi 0 {}
 
 
 scrap amont-2026_SP2 -projection plan -station-names "" "@amont-2026" -scale [0 0 78.7402 0 0 0 1 0 m]
