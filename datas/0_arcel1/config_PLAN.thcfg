@@ -19,31 +19,46 @@ select MP_arcelin_tot@Arcel1      #uncomment ONLY one
 
 
 
-### Plan 
+### Plan alti
 export map \
-     -projection plan \
+    -projection plan \
      -layout plan \
-     -output exports/arcel1-2026_plan.pdf 
+     -output exports/arcel1-2026_plan-altis.pdf 
 
-### Stations
+### Stations alti
 export map \
      -projection plan \
      -layout plan \
-     -layout centerline \
-     -output exports/arcel1-2026_plan-travail.pdf 
+     -layout centerline \   
+     -output exports/arcel1-2026_plan-travail-altis.pdf 
+     # l'ordre des layouts est importants !
+
+### Plan profs from F51
+export map \
+    -projection plan \
+     -layout plan \
+     -layout prof_from_F51 \
+     -output exports/arcel1-2026_plan-profs-F51.pdf    
+
+### Plan profs from Super Novanoise (SN)
+export map \
+    -projection plan \
+     -layout plan \
+     -layout prof_from_supernovanoise \
+     -output exports/arcel1-2026_plan-profs-SN.pdf   
 
 ### 3d
-export model \
+#export model \
      -format loch \
      -o exports/arcelin-2026.lox \
      #-wall-source maps
      
 
 ### Surface
-export map \
+#export map \
      -projection plan \
      -layout plan-surface \
-     -output exports/arcel1-2026_plan-surface.pdf
+     -output exports/arcel1-2026_plan-surface-altis.pdf
 
 ### DEBUG
 #export map \
@@ -97,8 +112,9 @@ export map \
 #export continuation-list \
      -o exports/arcelin-2026_continuations.html
 
+#export database -o exports/arcelin-2026.sql
 
 ######################## YEAR per YEAR ########################
-export map -projection plan \
+#export map -projection plan \
      -layout yearperyear \
      -output exports/arcelin-2026_annee-par-annee.pdf

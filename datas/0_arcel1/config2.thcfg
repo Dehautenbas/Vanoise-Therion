@@ -1,7 +1,19 @@
 encoding  utf-8
 
 
-################################# Layout général #############################
+
+layout prof_from_F51
+  cs UTM32
+  grid-origin 0 0 2538 m
+endlayout
+
+layout prof_from_supernovanoise
+  cs UTM32
+  grid-origin 0 0 2852 m
+endlayout
+
+
+
 layout general
     copy langue-fr          ### Change the language
     copy drawingconfig      ### Set colors/size of symbols, define new symbols
@@ -23,30 +35,31 @@ layout general
     symbol-hide point station        
     symbol-hide line survey
 
+
+
 endlayout
 
 
 
 layout comment
   code tex-map
-      \legendwidth=50cm
-      \legendtextsize={\size[30]}
-      \legendtextheadersize={\size[48]} 
-      \legendtextsectionsize={\size[36]}  %Taille mot "Légende"
-      %\legendtextcolor={\color[0 0 110]}      %# RGB values 0--100
-   endcode
+      %\legendtextcolor={\color[0 0 110]}      % RGB values 0--100
+      \let\oldlegendsymbolbox=\legendsymbolbox % def font legend symbol
+      \def\legendsymbolbox#1#2{\oldlegendsymbolbox{#1}{\ss #2}} % def font legend symbol #2
+      \currentdate={\ifnum\day<10 0\fi\the\day/\ifnum\month<10 0\fi\the\month/\the\year} % Pour redéfinir la date en format JJ/MM/AAAA
+    endcode
 
     map-comment "<br>\
-Carroyage 25 m <br>\ 
+<it>Carroyage 25 m <ss><br>\ 
 <br>\ 
-Localisation : Dalles de l'Arcelin, Pralognan la Vanoise, Savoie (73), France <br>\
+<bf>Localisation :<ss> Dalles de l'Arcelin, Pralognan la Vanoise, Savoie (73), France <br>\
 <br>\ 
-Coordonnées (UTM 32T) : <br>\
-Arcel1 :          325573  5027449  2603 m <br>\
-Fréquence 51 :    325515  5027518  2538 m <br>\
-Super Novanoise : 325904  5026965  2852 m <br>\
+<bf>Coordonnées (UTM 32T) : <br>\
+    Arcel1 :<ss>                325573  5027449  2603 m <br>\
+    <bf>Fréquence 51 :<ss>      325515  5027518  2538 m <br>\
+    <bf>Super Novanoise :<ss> 325904  5026965  2852 m <br>\
 <br>\
-Synthèse et dessin : Continent 8 - Martin Kern, Théophile Cailhol <br>\ 
+<bf>Synthèse et dessin :<ss> Continent 8 - Martin Kern, Théophile Cailhol <br>\ 
 "
 
 endlayout
@@ -57,17 +70,31 @@ endlayout
 layout plan
   copy general
 
+  code tex-map
+      \legendwidth=50cm
+      \legendtextheadersize={\size[70]\bf}     % Titre principal de la topo
+      \legendtextsectionsize={\size[30]\bf}       % Titres de sections (Légende, Auteurs...)
+      \legendtextsize={\size[30]}              % Texte courant et libellés des symboles
+  endcode
+
   #color map-fg scrap             ### couleur des galeries selon altitude, map ou scrap
 
   scale 1  200                    
   #base-scale 1 200      
   fonts-setup 7  8  10  14  60   ### A modifier si changement d'échelle !
   ###The defaults are 8  10  12  16  24 for scales upto 1:100; 7  8  10  14  20 for scales upto 1:200; 6  7  8  10  14 for scales upto 1:500 and 5  6  7  8  10 for scales smaller than 1:500.
-          
- 
-  map-header 20 40 nw              ### positionnement du cartouche 
+  
   map-header-bg on                 ### pour enlever le carroyage ou l'image de l'arrière plan de la légende
-  scale-bar 25 m
+
+      code tex-map
+            \cadretrue         % true = cadre autour de la légende
+            \legendbgfilltrue                     
+            \def\maplayout{
+            \legendbox{20}{40}{NW}{\cadre{\the\legendcontent}} %  positionnement du cartouche
+      }
+      endcode
+
+  scale-bar 50 m
   #copy scalebar_horiz
   #copy scalebar_vert
   legend on     
@@ -88,22 +115,36 @@ endlayout
 layout plan-surface
   copy general
 
+    code tex-map
+      \legendwidth=50cm
+      \legendtextheadersize={\size[70]\bf}     % Titre principal de la topo
+      \legendtextsectionsize={\size[30]\bf}       % Titres de sections (Légende, Auteurs...)
+      \legendtextsize={\size[30]}              % Texte courant et libellés des symboles
+  endcode
+
   #color map-fg scrap             ### couleur des galeries selon altitude, map ou scrap
 
   scale 1  200                    
   #base-scale 1 300                
  
-  map-header 20 40 nw              ### positionnement du cartouche 
   map-header-bg on                 ### pour enlever le carroyage ou l'image de l'arrière plan de la légende
-  scale-bar 25 m
-  map-header-bg on
+
+      code tex-map
+            \cadretrue         % true = cadre autour de la légende
+            \legendbgfilltrue                     
+            \def\maplayout{
+            \legendbox{20}{40}{NW}{\cadre{\the\legendcontent}} %  positionnement du cartouche
+      }
+      endcode
+
+  scale-bar 50 m
   #copy scalebar_horiz
   #copy scalebar_vert
   legend on     
   legend-columns 3
   colour-legend off
  
-  overlap 100 cm
+  overlap 100 cm  # marge entre le bord du document et les dderniers élements dessinés
 
   #grid bottom                                ### positionnement de la grille
   #grid-size 20 20 20 m                  ### dimension de la grille
@@ -122,14 +163,31 @@ endlayout
 layout coupe
   copy general
 
+    code tex-map
+      \legendwidth=50cm
+      \legendtextheadersize={\size[70]\bf}     % Titre principal de la topo
+      \legendtextsectionsize={\size[30]\bf}       % Titres de sections (Légende, Auteurs...)
+      \legendtextsize={\size[30]}              % Texte courant et libellés des symboles
+  endcode
+
   #color map-fg scrap             ### couleur des galeries selon altitude, map ou scrap
 
   scale 1  500                    
   base-scale 1 200                
   fonts-setup 14  14  14  16  60   ### A modifier si changement d'échelle !
  
-  map-header 2 68 sw             ### positionnement du cartouche  Lower-left corner of the map is 0 0, upper-right corner is 100 100
-  scale-bar 25 m
+  map-header-bg on                 ### pour enlever le carroyage ou l'image de l'arrière plan de la légende
+
+      code tex-map
+            \cadretrue         % true = cadre autour de la légende
+            \legendbgfilltrue                     
+            \def\maplayout{
+            \legendbox{2}{55}{SW}{\cadre{\the\legendcontent}} %  positionnement du cartouche
+            \legendbox{50}{100}{S}{\vbox to 8cm{}}   % Ajoute 2 cm de marge supplémentaire uniquement en HAUT
+      }
+      endcode
+
+  scale-bar 100 m
   #copy scalebar_horiz
   #copy scalebar_vert
   legend on     
@@ -139,6 +197,9 @@ layout coupe
   grid bottom                                ### positionnement de la grille
   grid-size 50 50 50 m                  ### dimension de la grille
   grid-coords all
+
+  overlap 5 cm  # marge entre le bord du document et les dderniers élements dessinés
+
 
 
 endlayout
@@ -162,14 +223,31 @@ layout yearperyear ##Pour l'export année par année ; A besoin du lookup ci-des
     copy legend
     copy comment
 
+      code tex-map
+      \legendwidth=50cm
+      \legendtextheadersize={\size[46]\bf}     % Titre principal de la topo
+      \legendtextsectionsize={\size[30]\bf}       % Titres de sections (Légende, Auteurs...)
+      \legendtextsize={\size[30]}              % Texte courant et libellés des symboles
+  endcode
+
     doc-title "Gouffre de l'Arcelin - Année par année"
 
     code tex-map
-      \cavename={"Gouffre de l'Arcelin - Année par année"}
+      \cavename={Gouffre de l'Arcelin\par\vskip 8pt Développement topographié par année d'exploration}
     endcode
 
     color map-bg 96
-    map-header 20 40 nw                   ### positionnement du cartouche 
+    map-header-bg on                 ### pour enlever le carroyage ou l'image de l'arrière plan de la légende
+
+      code tex-map
+            \cadretrue         % true = cadre autour de la légende
+            \legendbgfilltrue                     
+            \def\maplayout{
+            \legendbox{2}{2}{SW}{\cadre{\the\legendcontent}} %  positionnement du cartouche
+      }
+      endcode
+
+    scale-bar 100 m
     statistics topo off
     statistics carto off
     scale 1 500                      ### echelle
@@ -179,11 +257,12 @@ layout yearperyear ##Pour l'export année par année ; A besoin du lookup ci-des
     colour map-fg topo-date
 endlayout
 
-lookup topo-date -title "Par année d'exploration"   #Pour l'export année par année
-[2022.1.1 2022.12.31] [] "2022"
-[2023.1.1 2023.12.31] [] "2023"
-[2024.1.1 2024.12.31] [] "2024"
-[2025.1.1 2025.12.31] [] "2025"
+lookup topo-date -title "Développement topographié par année d'exploration"   #Pour l'export année par année
+[2022.1.1 2022.12.31] [] "<ss>2022 <it>- 156  m"
+[2023.1.1 2023.12.31] [] "<ss>2023 <it>- 550  m"
+[2024.1.1 2024.12.31] [] "<ss>2024 <it>- 1317 m"
+[2025.1.1 2025.12.31] [] "<ss>2025 <it>- 1261 m"
+[2026.1.1 2026.12.31] [] "<ss>2026 <it>- 423  m"
 
 
 endlookup

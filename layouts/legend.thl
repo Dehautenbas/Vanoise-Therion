@@ -32,7 +32,7 @@ layout legend
   code metapost
     def s_northarrow (expr rot) =
       begingroup
-        interim defaultscale:=0.5; % scale your north arrow here ; 0.5 is the best value for atlas
+        interim defaultscale:=1.5; % scale your north arrow here ; 0.5 is the best value for atlas
         T:=identity scaled defaultscale rotated -rot;
         interim linecap:=squared;
         interim linejoin:=rounded;
@@ -49,39 +49,78 @@ layout legend
 
 
 ### Change Scale bar type
-  code metapost
+ code metapost
     def s_scalebar (expr l, units, txt) =
       begingroup
         interim warningcheck:=0;
         tmpl:=l / Scale * cm * units / 2;
         tmpx:=l / Scale * cm * units / 5;
-        tmph:=3.5bp; % bar height
+        tmph:=10bp; % Hauteur de la barre (était à 3.5bp)
       endgroup;
-      pickup PenC;
+      % Épaisseur des traits (remplace PenC ; ajustez 1.2bp selon besoin)
+      pickup pencircle scaled 1.8bp;
       draw (-tmpl,0)--(tmpl,0)--(tmpl,-tmph)--(-tmpl,-tmph)--cycle;
       p:=(0,0)--(tmpx,0)--(tmpx,-tmph)--(0,-tmph)--cycle;
       for i:=-2.5 step 2 until 2:
         fill p shifted (i * tmpx,0);
       endfor;
       begingroup
-        interim labeloffset:=3.5bp;
+        interim labeloffset:=12bp; % Espace entre la barre et le texte (était à 3.5bp)
         for i:=0 step (l/5) until (l-1):
           tmpx:=tmpl * (i * 2 / l - 1);
-          label.bot(thTEX(decimal (i)),(tmpx,-tmph));
+          label.bot(thTEX("\size[30]" & decimal (i)),(tmpx,-tmph));
         endfor;
-        label.bot(thTEX(decimal (l) & "\thinspace" & txt),(tmpl,-tmph));
-        % Pour écrire l'échelle "1:scale" au dessus de la barre décommenter la ligne suivante :
-        label.top(thTEX("Echelle 1 : " & decimal (Scale*100)),(0,0));
+        label.bot(thTEX("\size[30]" & decimal (l) & "\thinspace" & txt),(tmpl,-tmph));
+        % Échelle "1:scale" au-dessus de la barre :
+        label.top(thTEX("\size[30]Echelle 1 : " & decimal (Scale*100)),(0,0));
       endgroup;
     enddef;
   endcode
+
+
+### pour encadrer la légende
+code tex-map
+    % commenter \cadretrue pour masquer le cadre ---
+    \newif\ifcadre
+    \cadretrue
+
+    % marges intérieurs
+    \def\margeH{30mm}
+    \def\margeV{30mm}
+
+
+    \def\cadre#1{%
+      \ifcadre
+        \def\epaisseur{1pt}%
+        \def\mH{\margeH}%
+        \def\mV{\margeV}%
+      \else
+        \def\epaisseur{0pt}%
+        \def\mH{0pt}%
+        \def\mV{0pt}%
+      \fi
+      \vbox{%
+        \hrule height \epaisseur
+        \hbox{%
+          \vrule width \epaisseur
+          \kern \mH
+          \vbox{\kern \mV #1 \kern \mV}%
+          \kern \mH
+          \vrule width \epaisseur
+        }%
+        \hrule height \epaisseur
+      }%
+    }
+  endcode
+
 
 
 
 ### Utiliser la fonction vskip pour espacer les éléments du header
 ### eg: \vskip6mm
 ### Language is latex
-# Ceci ne touche que les maps (plans)
+# Ceci ne touche que les maps
+
 
 code tex-map
     \legendcontent={
@@ -92,8 +131,9 @@ code tex-map
 
       
       %print northarrow
-      \ifnortharrow\vbox to 30pt{\line{\hfil\northarrow}\vss}
-       \vskip-40mm %Distance with title 
+      \ifnortharrow\vbox to 0pt{\line{\hfil\northarrow}\vss}
+
+
 
       
 
@@ -101,18 +141,18 @@ code tex-map
       %print cave map name
       \edef\tmp{\the\cavename} \ifx\tmp\empty \else
         {\the\legendtextheadersize\the\cavename}
-      \vskip9mm %Distance between title and scalebar
+      \vskip25mm %Distance between title and scalebar
       \fi
       %print scalebar
       \ifscalebar\scalebar
-      \vskip7mm
+      \vskip20mm
       \fi
       %print cavelength and depth
       \edef\tmp{\the\cavelength} \ifx\tmp\empty \else
-        {\the\legendtextsize\si\the\cavelengthtitle: \ss\the\cavelength\par}
+        {\the\legendtextsize\bf\the\cavelengthtitle: \ss\the\cavelength\par}
       \fi
       \edef\tmp{\the\cavedepth} \ifx\tmp\empty \else
-        {\the\legendtextsize\si\the\cavedepthtitle: \ss\the\cavedepth\par}
+        {\the\legendtextsize\bf\the\cavedepthtitle: \ss\the\cavedepth\par}
       %\vskip4mm
       \fi
       %print comment
@@ -133,12 +173,12 @@ code tex-map
                         %\fi
       %print explorers names
       \edef\tmp{\the\exploteam} \ifx\tmp\empty \else
-        {\the\legendtextsize\si\the\explotitle: \ss\the\exploteam\quad\si\the\explodate\par}
+        {\the\legendtextsize\bf\the\explotitle: \ss\the\exploteam\quad\si\the\explodate\par}
+        \vskip9mm
       \fi
       %print surveyors names
       \edef\tmp{\the\topoteam} \ifx\tmp\empty \else
-        {\the\legendtextsize\si\the\topotitle: \ss\the\topoteam\quad\si\the\topodate\par}
-     \vskip4mm
+        {\the\legendtextsize\bf\the\topotitle: \ss\the\topoteam\quad\si\the\topodate\par}
       \fi
       %%print the guides
       \edef\tmp{\the\guide} \ifx\tmp\empty \else
@@ -167,13 +207,14 @@ code tex-map
   
       % start bruces addition (compilation version and date modified to use built-in 5.3.15 variables)
       \edef\tmp{\the\thversion} \ifx\tmp\empty \else  %only write version and date if version is not emplty
-        {\the\legendtextsize\si\the\thversiontitleA: \ss\the\thversiontitleB}
+        {\the\legendtextsize\bf\the\thversiontitleA: \ss\the\thversiontitleB}
       % \fi
       % \edef\tmp{\the\currentdate} \ifx\tmp\empty \else
         {\the\legendtextsize\si\the\datetitle \ss\the\currentdate\par}
+        \vskip9mm
       \fi
 
-      # % end bruces addition
+       % end bruces addition
       %print copyrights
       \edef\tmp{\the\copyrights} \ifx\tmp\empty \else
         {\the\legendtextsize\ss\the\copyrights\par}
@@ -185,7 +226,7 @@ code tex-map
           %{\everypar{\hangindent=7.2em\hangafter=1}
           %\size[\thsizem]\si\ththankstotitle \ss\ththanksto\par}
       \fi
-      \vskip-9mm
+      \kern9mm
       %print legend
       \formattedlegend
     }
