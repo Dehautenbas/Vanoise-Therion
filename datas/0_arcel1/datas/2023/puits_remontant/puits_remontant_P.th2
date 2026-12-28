@@ -63,28 +63,25 @@ line floor-meander
   -131.39 -52.83
 endline
 
-line slope
+line floor-step
   -150.5 -228.0
   -98.0 -241.0
   -57.0 -235.0
   -2.0 -197.5
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   148.5 -434.5
   147.5 -392.0
   146.0 -354.5
-  l-size 40.0
 endline
 
 point -92.0 -512.5 continuation -attr Code "A" -attr cavite "Arcel1" -attr Reseau "2023" -attr CA "?" -text "Une 20aine de m non topo. Enlever le baudar (Martin)"
 
-line slope
+line floor-step
   -103.5 -421.0
   -60.0 -467.0
   -10.0 -479.5
-  l-size 40.0
 endline
 
 point 393.70 -472.44 station -name 6

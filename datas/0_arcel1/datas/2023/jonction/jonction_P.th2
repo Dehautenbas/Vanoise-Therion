@@ -233,47 +233,41 @@ line pit -reverse on
   smooth off
 endline
 
-line slope
+line floor-step
   534.27 -929.74
   509.16 -888.32 488.53 -843.19 478.21 -795.63
   475.01 -780.88 472.2 -743.12 470.98 -726.84
   470.6 -721.7 466.41 -659.19 466.41 -659.14
-  l-size 25.1
   466.82 -634.55 470.36 -610.11 472.23 -585.59
   smooth off
 endline
 
-line slope
+line floor-step
   607.08 -1158.09
   593.81 -1103.58 596.04 -1064.83 625.46 -1017.16
   smooth off
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   547.16 -1126.61
-  l-size 40.0
   547.02 -1114.9 546.01 -1077.05 548.3 -1065.97
   553.57 -1040.48 572.27 -1017.03 588.5 -997.84
   smooth off
 endline
 
-line slope
+line floor-step
   404.0 -674.0
   466.0 -655.0
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   440.0 -785.0
   471.0 -768.0
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   469.0 -895.0
   505.0 -878.0
-  l-size 40.0
 endline
 
 line wall
@@ -303,25 +297,22 @@ line wall
   smooth off
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   71.75 116.29
   85.7 125.85 153.07 148.99 179.0 147.0
   smooth off
-  l-size 40.0
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   68.0 -38.0
   78.0 -27.0 220.96 -0.19 238.0 -10.0
   smooth off
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   292.0 -298.0
   265.61 -304.96 233.0 -332.0 198.0 -390.0
   smooth off
-  l-size 40.0
 endline
 
 line border -id 2p-a8 -close on -visibility off
@@ -389,10 +380,9 @@ line wall -id jonctionGG
   smooth off
 endline
 
-line slope
+line floor-step
   112.0 512.0
   26.0 514.0
-  l-size 40.0
 endline
 
 point 577.91 -1160.52 station -name 7

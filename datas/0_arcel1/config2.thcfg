@@ -1,7 +1,5 @@
 encoding  utf-8
 
-
-
 layout prof_from_F51
   cs UTM32
   grid-origin 0 0 2538 m
@@ -233,7 +231,7 @@ layout yearperyear ##Pour l'export année par année ; A besoin du lookup ci-des
     doc-title "Gouffre de l'Arcelin - Année par année"
 
     code tex-map
-      \cavename={Gouffre de l'Arcelin\par\vskip 8pt Développement topographié par année d'exploration}
+      \cavename={Gouffre de l'Arcelin\par\vskip 16pt Développement topographié par année d'exploration}
     endcode
 
     color map-bg 96

@@ -120,20 +120,18 @@ area debris
   plan_1p-a11
 endarea
 
-line slope
+line floor-step
   9.0 763.0
   -48.0 642.0 178.62 57.5 200.0 -67.0
   217.56 -169.27 262.6 -402.39 290.0 -504.0
   318.35 -609.1 396.67 -663.28 438.0 -764.0
   490.81 -892.69 475.21 -845.6 500.0 -923.0
   smooth off
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   546.0 -814.0
   544.25 -792.02 524.99 -738.69 529.0 -717.0
-  l-size 40.0
   531.32 -704.43 533.11 -584.48 536.11 -573.94
   543.13 -549.3 544.05 -454.1 546.06 -431.53
   552.88 -354.93 561.93 -368.08 556.02 -288.22
@@ -227,19 +225,17 @@ line wall -reverse on
   smooth off
 endline
 
-line slope
+line floor-step
   523.52 -1128.76
   550.87 -1117.6
   578.71 -1118.94
-  l-size 40.0
 endline
 
-line slope
+line floor-step
   501.65 -972.55
   526.05 -956.78
   554.46 -947.11
   580.65 -947.11
-  l-size 40.0
 endline
 
 line wall -reverse on
@@ -297,10 +293,9 @@ line wall
   1666.82 -1134.19
 endline
 
-line slope
+line floor-step
   632.0 -681.0
   639.48 -656.4 643.35 -631.05 653.95 -607.62
-  l-size 40.0
   680.55 -548.8 747.73 -488.31 800.98 -455.15
   820.14 -443.22 842.27 -436.87 862.91 -427.73
   smooth off
@@ -576,18 +571,16 @@ line water-flow -subtype conjectural
   smooth off
 endline
 
-line slope
+line floor-step
   1476.27 -2868.75
   1544.46 -2830.5 1580.39 -2832.52 1654.59 -2838.59
   smooth off
-  l-size 19.8
 endline
 
-line slope
+line floor-step
   1472.61 -2620.95
   1544.75 -2588.06 1509.89 -2598.66 1575.94 -2585.29
   smooth off
-  l-size 21.8
 endline
 
 line border -id plan_1p-a22 -close on -subtype invisible
@@ -610,7 +603,7 @@ area debris
   plan_1p-a22
 endarea
 
-line slope
+line floor-step
   1465.76 -3562.82
   1489.93 -3545.83 1505.61 -3539.56 1518.28 -3510.32
   1523.35 -3498.63 1523.15 -3485.3 1525.27 -3472.73
@@ -618,7 +611,6 @@ line slope
   1549.73 -3356.8 1569.96 -3328.46 1595.17 -3297.21
   1623.95 -3261.55 1652.28 -3237.9 1694.17 -3219.12
   smooth off
-  l-size 26.5
 endline
 
 point 1532.78 -3185.34 blocks -scale xs
@@ -672,24 +664,21 @@ area ice
   plan_1p-a30
 endarea
 
-line slope
+line floor-step
   1467.01 -2193.31
   1417.0 -2196.0 1402.0 -2198.0 1364.8 -2237.96
   smooth off
-  l-size 20.1
 endline
 
-line slope
+line floor-step
   1408.47 -1907.51
   1331.22 -1933.71 1368.7 -1917.2 1296.17 -1957.35
   smooth off
-  l-size 15.8
 endline
 
-line slope
+line floor-step
   1379.69 -1644.55
   1360.2 -1638.59 1341.59 -1626.4 1321.21 -1626.68
-  l-size 40.0
   1265.45 -1627.44 1243.52 -1660.35 1206.0 -1694.0
   smooth off
 endline

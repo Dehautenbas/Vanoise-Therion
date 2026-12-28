@@ -553,9 +553,9 @@ layout drawingconfig
 			draw tmp_pic;
 		enddef;
 
-		#<en> To change slopes aspects
+		#<en> To change floor-steps aspects
 		#<fr> Pour modifier la ligne aspects
-		def l_slope (expr P,S)(text Q) = 
+		def l_floor-step (expr P,S)(text Q) = 
 			%show Q;
 			T:=identity;
 			numeric dirs[];
@@ -612,7 +612,7 @@ layout drawingconfig
 				if l=-1:
 					if (i=0) or (i=li):
 						lengths[i] := 1cm; % should never happen!
-						thwarning("slope width at the end point not specified");
+						thwarning("floor-step width at the end point not specified");
 						pi:=i;
 					else:
 						if ni<=i:

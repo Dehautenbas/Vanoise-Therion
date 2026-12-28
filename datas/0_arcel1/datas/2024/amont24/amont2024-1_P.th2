@@ -916,7 +916,7 @@ line wall
   smooth off
 endline
 
-line label -text [Cascade à la fonte ]
+line label -text [cascade (en crue) ]
   3679.0 698.0
   3727.5 601.0
 endline

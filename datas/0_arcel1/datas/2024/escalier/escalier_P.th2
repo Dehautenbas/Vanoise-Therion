@@ -153,18 +153,16 @@ endline
 
 point 1465.0 579.0 label -text "imp."
 
-line slope
+line floor-step
   1509.0 504.0
   1509.0 504.0 1536.0 469.0 1526.0 449.5
   smooth off
-  l-size 12.0
 endline
 
-line slope
+line floor-step
   1469.5 530.0
   1469.5 530.0 1504.0 466.0 1492.5 429.5
   smooth off
-  l-size 12.0
 endline
 
 point 1437.0 459.0 debris -orientation 307.9
@@ -194,16 +192,14 @@ line border
   smooth off
 endline
 
-line slope
+line floor-step
   1458.0 421.5
   1412.0 443.0 1404.5 489.5 1420.0 514.5
   smooth off
-  l-size 12.0
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   1388.5 496.5
-  l-size 12.0
   1388.5 496.5 1377.5 465.5 1391.5 442.0
   smooth off
 endline
@@ -246,18 +242,16 @@ line label -id l106-1594-557 -close on
   1527.5 572.5
 endline
 
-line slope
+line floor-step
   1537.0 558.5
   1537.0 558.5 1537.5 545.0 1531.5 537.5
   smooth off
-  l-size 8.0
 endline
 
-line slope
+line floor-step
   1511.5 569.5
   1510.5 566.5 1509.5 553.5 1503.5 551.5
   smooth off
-  l-size 8.0
 endline
 
 line wall -reverse on -subtype presumed
@@ -404,14 +398,13 @@ endline
 
 point 995.5 460.5 label -text "marmites" -scale s
 
-line slope -reverse on
+line floor-step -reverse on
   1821.5 346.0
   1821.5 346.0 1838.5 358.0 1842.5 354.5
   1846.5 351.0 1856.5 343.0 1853.5 336.5
   1850.5 330.0 1844.0 313.0 1839.5 313.5
   1835.0 314.0 1824.0 318.5 1819.5 321.0
   smooth off
-  l-size 6.0
 endline
 
 area clay

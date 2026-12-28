@@ -4,10 +4,11 @@ input ../../config3.thcfg
 
 source arcel1_tot.th
 
+cs UTM32
+
 ### Commenter ou décommenter la ligne "bitmap" dans le fichier mnt.th pour drapper l'image sat sur le mnt
 ### Si problème d'ouverture du 3d avec Loch, commenter la ligne bitmap
-
-#source ../surface/mnt-2.th
+source ../surface/mnt-2.th
 
 
 
@@ -26,7 +27,7 @@ export map \
      -output exports/arcel1-2026_plan-altis.pdf 
 
 ### Stations alti
-export map \
+#export map \
      -projection plan \
      -layout plan \
      -layout centerline \   
@@ -34,14 +35,14 @@ export map \
      # l'ordre des layouts est importants !
 
 ### Plan profs from F51
-export map \
+#export map \
     -projection plan \
      -layout plan \
      -layout prof_from_F51 \
      -output exports/arcel1-2026_plan-profs-F51.pdf    
 
 ### Plan profs from Super Novanoise (SN)
-export map \
+#export map \
     -projection plan \
      -layout plan \
      -layout prof_from_supernovanoise \
@@ -51,9 +52,7 @@ export map \
 #export model \
      -format loch \
      -o exports/arcelin-2026.lox \
-     #-wall-source maps
      
-
 ### Surface
 #export map \
      -projection plan \
@@ -96,14 +95,14 @@ export map \
 ######################## KML #######################
 #export map \
      -projection plan \
-     -output exports/arcelin-2026.kml  ###-> Pour murs
+     -output exports/arcelin-2026v2.kml  ###-> Pour murs
 
 #export model \
-     -output exports/arcelin-2026_shots.kml  ###-> pour fil de fer sans station avec splays shots
+     -output exports/arcelin-2026v2_shots.kml  ###-> pour fil de fer sans station avec splays shots
 
 #export model \
      -fmt shp \
-     -o exports/arcelin-2026.shp
+     -o exports/arcelin-2026v2.shp
 
 ######################## LISTES ########################
 #export survey-list \
@@ -115,6 +114,6 @@ export map \
 #export database -o exports/arcelin-2026.sql
 
 ######################## YEAR per YEAR ########################
-#export map -projection plan \
+export map -projection plan \
      -layout yearperyear \
      -output exports/arcelin-2026_annee-par-annee.pdf

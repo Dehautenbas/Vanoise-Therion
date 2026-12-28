@@ -63,11 +63,10 @@ line label -id l33-636-1449 -close off
   smooth off
 endline
 
-line slope
+line floor-step
   653.5 1445.75
   653.5 1445.75 672.5 1451.5 668.5 1464.75
   smooth off
-  l-size 3.8
 endline
 
 point 369.0 1386.75 blocks -orientation 85.6 -scale s
@@ -128,9 +127,8 @@ endline
 
 point 636.0 1365.5 air-draught -orientation 354.6
 
-line slope -reverse on
+line floor-step -reverse on
   662.5 1486.0
-  l-size 5.0
   662.5 1486.0 653.5 1447.5 639.25 1440.25
   smooth off
 endline
@@ -761,20 +759,18 @@ endline
 
 point 1176.75 521.25 label -text "gour fossile" -scale xs
 
-line slope
+line floor-step
   1173.0 445.25
   1173.0 445.25 1202.25 449.75 1205.25 458.5
   smooth off
-  l-size 8.6
 endline
 
 point 1197.5 499.25 label -text ?
 
-line slope
+line floor-step
   1172.25 498.25
   1172.25 498.25 1181.25 480.0 1197.0 477.5
   smooth off
-  l-size 6.9
 endline
 
 point 1144.75 497.5 rimstone-pool
@@ -793,18 +789,16 @@ line flowstone
   smooth off
 endline
 
-line slope
+line floor-step
   1097.0 654.75
   1097.0 654.75 1125.3 666.42 1129.75 669.0
   smooth off
-  l-size 4.0
 endline
 
-line slope
+line floor-step
   1072.75 710.25
   1072.75 710.25 1091.25 723.75 1092.5 728.75
   smooth off
-  l-size 7.0
 endline
 
 area sand
@@ -1196,30 +1190,26 @@ line water-flow
   smooth off
 endline
 
-line slope
+line floor-step
   1413.25 470.75
   1413.25 470.75 1433.75 475.0 1441.75 474.25
   smooth off
-  l-size 14.1
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   1454.25 430.0
   1454.25 430.0 1423.25 427.0 1416.5 425.5
   smooth off
-  l-size 7.7
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   1477.25 296.25
   1477.25 296.25 1460.5 295.25 1453.5 292.5
   smooth off
-  l-size 7.8
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   1485.5 242.5
-  l-size 7.5
   1485.5 242.5 1467.5 243.5 1461.5 239.25
   smooth off
 endline

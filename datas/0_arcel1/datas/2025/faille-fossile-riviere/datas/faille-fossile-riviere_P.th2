@@ -53,20 +53,16 @@ line label -id l59-1630-373 -close on
   1577.0 426.0
 endline
 
-line slope
+line floor-step
   1665.5 405.5
-  l-size 40.0
   1665.5 405.5 1676.5 375.0 1669.0 364.5
   smooth off
-  l-size 13.1
 endline
 
-line slope -reverse on
+line floor-step -reverse on
   1572.0 432.5
-  l-size 14.8
   1572.0 432.5 1560.0 418.0 1565.5 400.0
   smooth off
-  l-size 11.7
 endline
 
 line wall -reverse on

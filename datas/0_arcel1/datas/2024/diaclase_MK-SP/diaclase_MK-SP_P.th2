@@ -79,11 +79,10 @@ endline
 
 point 2608.5 232.0 continuation -attr Code "A" -attr cavite "Arcel1" -attr Reseau "Diaclase remontante" -attr CA "Fort et descendant" -text "Rétrécissement ponctuel dans la faille mais ça passe et ça continue plus large derrière."
 
-line slope -reverse on
+line floor-step -reverse on
   2102.75 990.0
   2106.5 987.25 2119.75 983.75 2125.5 987.0
   smooth off
-  l-size 9.0
 endline
 
 line rock-edge
@@ -155,11 +154,10 @@ line rock-border -close on
   2153.5 916.25 2149.0 923.0 2145.75 921.25
 endline
 
-line slope
+line floor-step
   2093.5 1020.75
   2102.75 1023.0 2110.75 1037.5 2123.0 1037.25
   smooth off
-  l-size 8.5
 endline
 
 line label -text "Faille   -   +30m"
