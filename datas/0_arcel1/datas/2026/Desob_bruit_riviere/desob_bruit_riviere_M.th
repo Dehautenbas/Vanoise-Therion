@@ -9,7 +9,7 @@ map MP_desob_bruit_riviere -proj plan -title "desob_bruit_riviere"
 endmap
 
 
-#map MC_desob_bruit_riviere -proj extended -title "desob_bruit_riviere"
- # desob_bruit_riviere_SC1
+map MC_desob_bruit_riviere -proj extended -title "desob_bruit_riviere"
+ desob_bruit_riviere_SC1
 
-#endmap
+endmap

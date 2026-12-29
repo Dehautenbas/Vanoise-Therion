@@ -22,7 +22,7 @@ select MC_arcelin_tot@Arcel1     #uncomment ONLY one
 export map \
      -projection extended \
      -layout coupe \
-     -output exports/arcel1-2026_coupe.pdf 
+     -output exports/arcel1-2026_coupe-altis.pdf 
 
 
 ### STATIONS 
@@ -30,7 +30,7 @@ export map \
      -projection extended \
      -layout coupe \
      -layout centerline \   
-     -output exports/arcel1-2026_coupe-travail.pdf 
+     -output exports/arcel1-2026_coupe-travail-altis.pdf 
      # l'ordre des layouts est importants !
 
 ### Coupe profs from F51

@@ -8,7 +8,7 @@ cs UTM32
 
 ### Commenter ou décommenter la ligne "bitmap" dans le fichier mnt.th pour drapper l'image sat sur le mnt
 ### Si problème d'ouverture du 3d avec Loch, commenter la ligne bitmap
-source ../surface/mnt-2.th
+source ../surface/mnt-utm32.th
 
 
 
@@ -27,7 +27,7 @@ export map \
      -output exports/arcel1-2026_plan-altis.pdf 
 
 ### Stations alti
-#export map \
+export map \
      -projection plan \
      -layout plan \
      -layout centerline \   
@@ -35,26 +35,26 @@ export map \
      # l'ordre des layouts est importants !
 
 ### Plan profs from F51
-#export map \
+export map \
     -projection plan \
      -layout plan \
      -layout prof_from_F51 \
      -output exports/arcel1-2026_plan-profs-F51.pdf    
 
 ### Plan profs from Super Novanoise (SN)
-#export map \
+export map \
     -projection plan \
      -layout plan \
      -layout prof_from_supernovanoise \
      -output exports/arcel1-2026_plan-profs-SN.pdf   
 
 ### 3d
-#export model \
+export model \
      -format loch \
      -o exports/arcelin-2026.lox \
      
 ### Surface
-#export map \
+export map \
      -projection plan \
      -layout plan-surface \
      -output exports/arcel1-2026_plan-surface-altis.pdf

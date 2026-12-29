@@ -1,0 +1,82 @@
+encoding  utf-8
+##XTHERION## xth_me_area_adjust -128.0 -128.0 698.865 521.7
+##XTHERION## xth_me_area_zoom_to 200
+##XTHERION## xth_me_image_insert {153.51999999999998 1 1.0} {157.47899999999998 0} desob_bruit_riviere_C.xvi 0 {}
+
+
+
+scrap desob_bruit_riviere_SC1 -projection extended -station-names "" "@desob_bruit_riviere" -scale [-128.0 -128.0 442.96 -128.0 0.0 0.0 14.502384000000001 0.0 m]
+
+line wall -subtype presumed
+  185.0 36.0
+  altitude .
+  185.0 36.0 273.5 39.5 290.5 38.0
+endline
+
+line wall -reverse on
+  185.0 36.0
+  152.0 37.5 34.0 35.0 19.0 35.5
+endline
+
+point 328.5 50.5 label -text "imp."
+
+point -92.0 62.0 label -text "imp."
+
+line water-flow
+  -55.5 49.0
+  -40.5 50.5 126.0 49.5 142.5 49.0
+  159.0 48.5 288.5 50.5 295.5 50.5
+endline
+
+line wall -subtype presumed
+  -31.0 69.5
+  -16.0 69.5 12.0 65.5 22.5 70.5
+endline
+
+line wall
+  22.5 70.5
+  33.0 75.5 96.0 127.0 101.0 133.0
+  106.0 139.0 131.5 168.5 138.5 174.5
+  145.5 180.5 192.5 192.5 202.5 194.5
+  212.5 196.5 228.0 184.5 238.0 194.0
+  248.0 203.5 274.0 225.5 278.5 236.5
+endline
+
+line wall -subtype debris
+  314.5 225.0
+  304.5 221.5 296.5 206.0 291.0 194.5
+  285.5 183.0 252.5 167.5 239.5 168.5
+  226.5 169.5 207.5 176.5 201.5 170.0
+endline
+
+line wall
+  201.5 170.0
+  195.5 163.5 174.0 152.0 173.0 142.5
+  172.0 133.0 173.5 82.5 179.5 76.0
+endline
+
+line wall -subtype presumed
+  -43.5 37.0
+  -43.5 37.0 12.5 35.0 19.0 35.5
+endline
+
+line wall -subtype presumed
+  179.5 76.0
+  185.5 69.5 279.0 75.0 289.0 74.5
+endline
+
+point 70.84 70.94899999999998 station -name 1
+
+point 153.51999999999998 157.47899999999998 station -name 0
+
+point 200.61 179.939 station -name 2
+
+point 237.94 177.719 station -name 3
+
+point 283.83 217.04899999999998 station -name 4
+
+point 221.5 120.0 label -text "R5"
+
+endscrap
+
+

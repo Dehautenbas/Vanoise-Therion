@@ -5,16 +5,9 @@ input desob_bruit_riviere_M.th
 
 
     input datas/desob_bruit_riviere.th    
-
     
-
-
-#####   PLAN    #####
-    input datas/desob_bruit_riviere.th2
-
-
-##### COUPE EXTENTED #####   
- #   input datas/desob_bruit_riviere_C.th2
+    input datas/desob_bruit_riviere_P.th2
+    input datas/desob_bruit_riviere_C.th2
 
 
 

@@ -11,7 +11,7 @@ map MP_arcelin_tot  -proj plan
   break
   MP_2023@2023_tot
   break
-  MP_tube-de-prechauffage@tube-de-prechauffage_tot [0 -12 m] above
+  MP_tube-de-prechauffage@tube-de-prechauffage_tot [0 -12 m] below
   break
   MP_pts_oublie@pts_oublie_tot 
   break
@@ -95,6 +95,8 @@ endmap
   MC_amont-2026@amont-2026_tot
   break
   MC-2_amont-2026@amont-2026_tot [0 15] below
+  break
+  MC_desob_bruit_riviere@desob_bruit_riviere_tot
 
   endmap   
 

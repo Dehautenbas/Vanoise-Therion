@@ -1,6 +1,6 @@
 encoding  utf-8
 ##XTHERION## xth_me_area_adjust 121.5 127.5 3251.5099999999998 1293.975
-##XTHERION## xth_me_area_zoom_to 100
+##XTHERION## xth_me_area_zoom_to 200
 ##XTHERION## xth_me_image_insert {2650.09 1 1.0} {334.65000000000003 6} faille-fossile-riviere_C.xvi 0 {}
 
 
@@ -170,20 +170,6 @@ point 345.5 343.5 blocks -scale s
 
 line border
 endline
-
-line border
-  277.5 307.5
-  277.5 307.5 257.5 310.5 267.0 317.0
-  276.5 323.5 285.5 324.5 287.5 324.5
-  289.5 324.5 303.0 325.0 305.5 322.5
-  308.0 320.0 308.5 316.5 308.5 314.0
-  308.5 311.5 308.0 306.0 308.0 306.0
-  smooth off
-endline
-
-point 327.0 211.5 label -text [blocs à dégager bruit de riviere suite visible]
-
-point 279.5 257.0 continuation
 
 line wall -id G1-b
   301.75 276.75

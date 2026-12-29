@@ -86,6 +86,8 @@ input arcel1_map.th
   input datas/2026/Desob_bruit_riviere/desob_bruit_riviere_tot.th
     equate 127@faille-fossile-riviere.faille-fossile-riviere_tot 8@desob_bruit_riviere.desob_bruit_riviere_tot
       join SP1_faille-fossile-riviere@faille-fossile-riviere_tot desob_bruit_riviere_SP2@desob_bruit_riviere_tot
+      join SC11_faille-fossile-riviere@faille-fossile-riviere_tot desob_bruit_riviere_SC1@desob_bruit_riviere_tot
+
 
 
 centerline
@@ -106,7 +108,7 @@ data normal from to length compass clino ignoreall
 
     # Super Novanoise
     supernovanoise 0.0_supernovanoise 0.01 0.01 0.01
-    fix 0.0_supernovanoise 325904.17 5026965.86 2852 # 2852 = alti gps tel // mnt carto = 2880
+    fix 0.0_supernovanoise 325904.17 5026965.86 2863 # 2852 = alti gps tel // mnt carto = 2880
 
 
 

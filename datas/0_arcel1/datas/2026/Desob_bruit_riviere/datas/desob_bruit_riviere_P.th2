@@ -365,7 +365,7 @@ line wall -reverse on -subtype presumed
   157.0 260.25
 endline
 
-point 151.5 282.25 label -text "imp."
+point 145.75 287.0 label -text "imp."
 
 line wall
   172.0 261.0
